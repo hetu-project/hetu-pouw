@@ -4,7 +4,15 @@ A research proposal for rewarding useful AI inference. This branch includes a pu
 
 **评审结论**　公开任务协议以两个独立复核者的完整复算为计奖前提。隐私推理实验目前只验证了部分计算。尚未证明完整 32 层推理、随机评分和判档可用同一份零知识证明验证，也未实现这套联合证明的 10% 总开销目标。
 
-[协议评审稿 PDF](docs/protocol/Hetu-PoUW-v1.0-rc.1.pdf) · [核心协议](docs/protocol/protocol.md) · [技术附录](docs/protocol/appendix.md) · [Pearl 对比](docs/protocol/pearl.md) · [复现说明](benchmarks/README.md)
+[协议评审稿 PDF](docs/protocol/Hetu-PoUW-v1.0-rc.1.pdf) · [核心协议](docs/protocol/protocol.md) · [技术附录](docs/protocol/appendix.md) · [Pearl 协议对比](docs/protocol/pearl.md) · [复现说明](benchmarks/README.md)
+
+## H100 对照评审 · Pearl v1.6.3
+
+[正式报告](docs/pearl-h100-review.md) · [144 行逐批 CSV](benchmarks/pearl-v1.6.3/batch.csv) · [原始 JSONL](benchmarks/pearl-v1.6.3/raw/) · [离线复核](benchmarks/pearl-v1.6.3/README.md)
+
+同一张 H100 处理同一批 1,536 条请求，Hetu 原生路径合格 1,267 条，Pearl 开启挖矿时合格 1,292 条。Hetu 生成阶段的合格吞吐为后者的 **0.934 倍**，单位 GPU 电量合格产出为 **0.864 倍**。两套原生引擎的权重和精度不同，不能据此分离协议本身的影响。
+
+单条中签推理的完整线性投影量估算为 14.3983 万亿 MAC，Pearl 实测进入挖矿算子的投影量为 9.3952 万亿 MAC。**1.5325 倍仅表示这两个范围之比**。本轮未提交区块或结算，无法比较挖矿收益。
 
 ## 方案
 

@@ -2,6 +2,12 @@
 
 从仓库根目录运行 `bash scripts/check.sh`。该脚本检查协议算例、读取保存的验证密钥与证明、重算各组统计，不执行模型。验证密钥属于实验设置。脚本不会验证历史任务签名或证明实验在指定硬件上执行。
 
+## Pearl v1.6.3 对照
+
+[实验说明和字段字典](pearl-v1.6.3/README.md) · [评审结论](../docs/pearl-h100-review.md) · [原始记录](pearl-v1.6.3/raw/)
+
+从仓库根目录执行 `python3 benchmarks/pearl-v1.6.3/verify.py`，即可离线核对 240 条记录、144 行 CSV 及主要比值。
+
 ## GPU 测试
 
 建议在独立 Linux 临时目录运行，避免覆盖归档的证明及计时。需要 H100、支持 sm_90a 的 nvcc、PyTorch 2.9.1+cu128、NumPy、safetensors。模型快照及分片哈希见 [runtime](runtime/weights.json)。自行确认模型访问和使用许可。以下命令从仓库根目录执行。
