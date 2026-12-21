@@ -4,6 +4,8 @@
 
 [逐批数据 CSV](../benchmarks/pearl-v1.6.3/batch.csv) · [原始记录](../benchmarks/pearl-v1.6.3/raw/) · [指标复核与实验说明](../benchmarks/pearl-v1.6.3/README.md) · [协议计量与结算](protocol/protocol.md)
 
+> 本文保留首轮每批 32 条的原始结论。后续加入融合内核，并把双方都调到每批 64 条，详见[同批量复测及瓶颈分析](../benchmarks/hetu-throughput/README.md)。
+
 ## 1. 评审意见
 
 **保留按完整任务交付和业务质量分档的设计。当前证据不支持吞吐、能效或挖矿收益领先的主张。** 若要求完整私有推理联合证明及端到端增量成本不超过 10%，本轮无法验收。

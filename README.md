@@ -6,11 +6,24 @@ A research proposal for rewarding useful AI inference. This branch includes a pu
 
 [协议评审稿 PDF](docs/protocol/Hetu-PoUW-v1.0-rc.1.pdf) · [核心协议](docs/protocol/protocol.md) · [技术附录](docs/protocol/appendix.md) · [Pearl 协议对比](docs/protocol/pearl.md) · [复现说明](benchmarks/README.md)
 
-## H100 对照评审 · Pearl v1.6.3
+## H100 同批量复测 · Pearl v1.6.3
+
+[完整评审报告](benchmarks/hetu-throughput/README.md) · [原始数据](benchmarks/hetu-throughput/raw/) · [CUDA 内核](benchmarks/hetu-throughput/fast.cu) · [复核说明](benchmarks/hetu-throughput/RUNBOOK.md)
+
+同一张 H100 分时处理相同的 1,536 条请求，每批 64 条。融合 FP8 激活量化和 RoPE 后，Hetu 每卡时合格产出高 **33.9%**，每千瓦时合格产出高 **22.2%**。合格率仍低 **1.50 个百分点**，相差 23 条。
+
+| 生成阶段 | 耗时 | GPU 能量 | 合格数 | 合格率 | 合格条/卡时 | 合格条/kWh |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Pearl 开启挖矿算子 | 111.00 秒 | 68.60 kJ | 1,290 | 83.98% | 41,838 | 67,693 |
+| Hetu 融合内核与异步检查点 | 81.44 秒 | 55.13 kJ | 1,267 | 82.49% | 56,004 | 82,743 |
+
+Hetu 全部 98,304 个输出 token 和 32 层检查点的分组摘要与原版一致。两轮抽样评分另行回放通过。两套引擎使用不同权重及数值路径，每种全量配置各跑一次。测量范围为生成阶段，未计入后续评分、联合证明、网络和结算，不能据此推算实际奖励。
+
+## 首轮对照 · 每批 32 条
 
 [正式报告](docs/pearl-h100-review.md) · [144 行逐批 CSV](benchmarks/pearl-v1.6.3/batch.csv) · [原始 JSONL](benchmarks/pearl-v1.6.3/raw/) · [离线复核](benchmarks/pearl-v1.6.3/README.md)
 
-同一张 H100 处理同一批 1,536 条请求，Hetu 原生路径合格 1,267 条，Pearl 开启挖矿时合格 1,292 条。Hetu 生成阶段的合格吞吐为后者的 **0.934 倍**，单位 GPU 电量合格产出为 **0.864 倍**。两套原生引擎的权重和精度不同，不能据此分离协议本身的影响。
+首轮在同一张 H100 处理 1,536 条请求，优化前的 Hetu 原生路径合格 1,267 条，Pearl 开启挖矿时合格 1,292 条。Hetu 生成阶段的合格吞吐为后者的 **0.934 倍**，单位 GPU 电量合格产出为 **0.864 倍**。两套原生引擎的权重和精度不同，不能据此分离协议本身的影响。
 
 单条中签推理的完整线性投影量估算为 14.3983 万亿 MAC，Pearl 实测进入挖矿算子的投影量为 9.3952 万亿 MAC。**1.5325 倍仅表示这两个范围之比**。本轮未提交区块或结算，无法比较挖矿收益。
 

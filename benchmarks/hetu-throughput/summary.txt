@@ -1,0 +1,44 @@
+old Hetu32 slower, more energy, of 48: [46, 47]
+Hetu {'neither_correct_position': 41, 'pass': 1267, 'second_correct': 137, 'first_correct': 89, 'reversed': 1, 'invalid_json': 1}
+Pearl32 both / H only / P only / neither [1204, 63, 88, 181]
+Hetu errors on P-only {'neither_correct_position': 22, 'second_correct': 40, 'first_correct': 26}
+model.step prefill, decode ms 32 4018.864 1944.43
+model.step prefill, decode ms 64asyncQR 2464.493 872.099
+GPU1 single process samples 64asyncQR 27
+GPU1 single process samples 32 47
+GPU1 single process samples 64async 41
+model.step prefill, decode ms 32QR 2467.802 1314.213
+GPU1 single process samples 32QR 31
+Hetu32QR vs Pearl32 faster batches, median seconds 48 1.9749524504877627 2.8655681220116094
+pilot seconds, J 32 6.25348 3619.517
+pilot seconds, J 32plain 6.01628 3559.066
+pilot seconds, J 32async 6.12879 3620.005
+pilot seconds, J 64 5.43064 3433.6245
+pilot seconds, J 64async 5.41502 3437.585
+pilot seconds, J 64asyncQ 3.93573 2552.1015
+pilot seconds, J 64asyncQR 3.49303 2299.421
+pilot seconds, J 32asyncQR 3.92275 2433.626
+GPU1 single process samples Pearl64 36
+Hetu64asyncQR vs Pearl64 faster batches, median seconds 24 3.390072207956109 4.617972745967563
+Pearl64 {'pass': 1290, 'second_correct': 120, 'first_correct': 99, 'neither_correct_position': 22, 'reversed': 4, 'wrong_schema': 1}
+Pearl64 both / H only / P only / neither [1203, 64, 87, 182]
+Hetu errors on P-only {'neither_correct_position': 22, 'second_correct': 40, 'first_correct': 25}
+Pearl32 vs 64 changed verdicts 2
+Pearl32 good=1292.00000 pct=84.11458 sec=140.77723 kJ=76.26523 W=541.74404 good_per_h=33039.43374 good_per_kWh=60987.16603 J_per_good=59.02881
+Equal qualified output limits at 1267 good, sec and kJ: 138.05321351192632 74.78950568266254
+Hetu32-old good=1267.00000 pct=82.48698 sec=147.80913 kJ=86.59363 W=585.84763 good_per_h=30858.71726 good_per_kWh=52673.62288 J_per_good=68.34540
+64asyncQR good=1267.00000 pct=82.48698 sec=81.44442 kJ=55.12508 W=676.84302 good_per_h=56003.83972 good_per_kWh=82742.73106 J_per_good=43.50835
+32 good=1267.00000 pct=82.48698 sec=147.81229 kJ=86.62706 W=586.06129 good_per_h=30858.05681 good_per_kWh=52653.29272 J_per_good=68.37179
+64async good=1267.00000 pct=82.48698 sec=126.94249 kJ=82.05929 W=646.42892 good_per_h=35931.23225 good_per_kWh=55584.19677 J_per_good=64.76661
+32QR good=1267.00000 pct=82.48698 sec=95.45099 kJ=58.42151 W=612.05771 good_per_h=47785.78049 good_per_kWh=78073.97802 J_per_good=46.11011
+Pearl64 good=1290.00000 pct=83.98438 sec=111.00000 kJ=68.60410 W=618.05492 good_per_h=41837.83762 good_per_kWh=67692.75019 J_per_good=53.18147
+Equal qualified output limits at 1267 good, sec and kJ: 109.02093079442342 67.38092317751938
+Hetu32-old vs Pearl32 sec=+4.995% kJ=+13.543% W=+8.141% good_per_h=-6.600% good_per_kWh=-13.632%
+32 vs Hetu32-old sec=+0.002% kJ=+0.039% W=+0.036% good_per_h=-0.002% good_per_kWh=-0.039%
+64async vs 32 sec=-14.119% kJ=-5.273% W=+10.301% good_per_h=+16.440% good_per_kWh=+5.566%
+64asyncQR vs 64async sec=-35.841% kJ=-32.823% W=+4.705% good_per_h=+55.864% good_per_kWh=+48.860%
+32QR vs 32 sec=-35.424% kJ=-32.560% W=+4.436% good_per_h=+54.857% good_per_kWh=+48.279%
+32QR vs Pearl32 sec=-32.197% kJ=-23.397% W=+12.979% good_per_h=+44.633% good_per_kWh=+28.017%
+64asyncQR vs Pearl64 sec=-26.627% kJ=-19.648% W=+9.512% good_per_h=+33.859% good_per_kWh=+22.233%
+64asyncQR vs 32 sec=-44.900% kJ=-36.365% W=+15.490% good_per_h=+81.489% good_per_kWh=+57.146%
+PASS: 48 token and checkpoint groups x 4 full runs, 4 scoring replays, 2 Pearl baselines
