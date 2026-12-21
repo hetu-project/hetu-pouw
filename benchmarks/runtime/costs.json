@@ -1,0 +1,56 @@
+{
+  "single": {
+    "baseline": 125.692900712,
+    "capture": 126.191593485,
+    "strict": 1267,
+    "high": 19,
+    "charged_before_other_jobs": 145.451823504,
+    "service_components_s": {
+      "registration": 0.643952584,
+      "beacon_wait_fetch_verify": 7.25254408,
+      "opening_including_miner": 2.790833563,
+      "simultaneous_review": 4.278007141,
+      "settle": 0.01688551
+    },
+    "delta_checkpoints": 0.498692773,
+    "rated_sample_ms": 45.4404,
+    "raw_token_differences": 0,
+    "charged_panel": 145.451823504,
+    "extra_percent": 15.719999045350697,
+    "under_budget": false,
+    "slack_ms": -7189.6327207999875
+  },
+  "continuous": {
+    "baseline": 125.833151046,
+    "capture": 126.100929242,
+    "strict": 1268,
+    "high": 23,
+    "charged_before_other_jobs": 148.432253916,
+    "service_components_s": {
+      "registration": 0.669734436,
+      "beacon_wait_fetch_verify": 10.47585055,
+      "opening_including_miner": 3.093636374,
+      "simultaneous_review": 4.040703791,
+      "settle": 0.010695732
+    },
+    "delta_checkpoints": 0.267778196,
+    "rated_sample_ms": 55.006800000000005,
+    "raw_token_differences": 0,
+    "overlap_s": {
+      "baseline": 10.48248094,
+      "beacon": 8.025642437,
+      "covered": 8.025322898,
+      "queued": 0.000319539,
+      "uncovered": 0.000319539,
+      "wait_and_work": 10.47585055,
+      "work": 10.474452445
+    },
+    "all_queue_rate": 8.888651839463584,
+    "wall_queue_rate": 5.924425556585777,
+    "both_reserved_after_generation_percent": 19.19692140494024,
+    "charged_panel": 137.957801471,
+    "extra_percent": 9.635497739834609,
+    "under_budget": true,
+    "slack_ms": 458.6646796000061
+  }
+}

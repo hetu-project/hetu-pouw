@@ -1,0 +1,147 @@
+{
+  "review_date": "2026-12-20",
+  "scope": "Local source index and recorded timings. Historic signatures remain in the original project. No transfers or fresh GPU execution.",
+  "local_recheck": {
+    "commands": [
+      "outputs/hetu-h100-accept/check.sh"
+    ],
+    "exit_code": 0,
+    "combined_test_ledger": {
+      "samples": 50,
+      "high": 42,
+      "repeated": 0,
+      "reservations": 15360,
+      "issued": 0
+    }
+  },
+  "historical_costs": {
+    "single": {
+      "baseline": 125.692900712,
+      "capture": 126.191593485,
+      "strict": 1267,
+      "high": 19,
+      "charged_before_other_jobs": 145.451823504,
+      "service_components_s": {
+        "registration": 0.643952584,
+        "beacon_wait_fetch_verify": 7.25254408,
+        "opening_including_miner": 2.790833563,
+        "simultaneous_review": 4.278007141,
+        "settle": 0.01688551
+      },
+      "delta_checkpoints": 0.498692773,
+      "rated_sample_ms": 45.4404,
+      "raw_token_differences": 0,
+      "charged_panel": 145.451823504,
+      "extra_percent": 15.719999045350697,
+      "under_budget": false,
+      "slack_ms": -7189.6327207999875
+    },
+    "continuous": {
+      "baseline": 125.833151046,
+      "capture": 126.100929242,
+      "strict": 1268,
+      "high": 23,
+      "charged_before_other_jobs": 148.432253916,
+      "service_components_s": {
+        "registration": 0.669734436,
+        "beacon_wait_fetch_verify": 10.47585055,
+        "opening_including_miner": 3.093636374,
+        "simultaneous_review": 4.040703791,
+        "settle": 0.010695732
+      },
+      "delta_checkpoints": 0.267778196,
+      "rated_sample_ms": 55.006800000000005,
+      "raw_token_differences": 0,
+      "overlap_s": {
+        "baseline": 10.48248094,
+        "beacon": 8.025642437,
+        "covered": 8.025322898,
+        "queued": 0.000319539,
+        "uncovered": 0.000319539,
+        "wait_and_work": 10.47585055,
+        "work": 10.474452445
+      },
+      "all_queue_rate": 8.888651839463584,
+      "wall_queue_rate": 5.924425556585777,
+      "both_reserved_after_generation_percent": 19.19692140494024,
+      "charged_panel": 137.957801471,
+      "extra_percent": 9.635497739834609,
+      "under_budget": true,
+      "slack_ms": 458.6646796000061
+    }
+  },
+  "historical_packet_bytes_each": {
+    "cert.packet": 217,
+    "payload.packet": 270000,
+    "reg.packet": 442512,
+    "reveal.packet": 11392,
+    "voteA.packet": 2521,
+    "voteB.packet": 2521
+  },
+  "Atoshi-chain_sha256": {
+    "outputs/hetu-25-delivery/README.md": "794add73f897a57a9e5f3423c3a52a0030186e56023431df9ce63b3686ef7f7b",
+    "outputs/hetu-25-delivery/assign.py": "ed184c93c86c85a355c260bb81a18d2453e5653c0d3a38dc7efa0c65ddd01482",
+    "outputs/hetu-25-delivery/history.json": "8371254974fe0ec99834095f4a6bb8f71edea04313031564b4a0bd6d37dc6f3f",
+    "outputs/hetu-25-delivery/history_check.py": "75c456336ce20e51300f917723c0571b766fc63b8a6a8eed19db4a93477f523b",
+    "outputs/hetu-25-delivery/tier_rules.py": "f11f74ec0ba9a1761267427ec598089f482f728883ded7ee5d03ab8cc632469c",
+    "outputs/hetu-25-delivery/transport.py": "a91d8601947b06c24c8b35ee9147a22a3801bbac066d68ae010540e25718b658",
+    "outputs/hetu-h100-accept/README.md": "5f034f325fd2c292c8020076d8b415d94f4ac6382a2c8c85cd0d641a6a001ba9",
+    "outputs/hetu-h100-accept/audit.py": "f232406a7eb0fd23b080134c7f1557c8dda683976859e3c69fbdf7cf9021ea54",
+    "outputs/hetu-h100-accept/beacon.py": "0fc308e3aaba3b5a546c811f140df27e11938b9bc5ea80398d80fc1529007cea",
+    "outputs/hetu-h100-accept/catalog.py": "72b2a6402a15a872b54661df9bbeb9e3530999a1dd47e300e1516ab159a78fc2",
+    "outputs/hetu-h100-accept/check.sh": "9f7e55795438e63d940af8ba2f087f25c22c18e1f3aa3bedd1e26ead0f098baf",
+    "outputs/hetu-h100-accept/costs.json": "4123af5589d67ae103efaa4118ab72097827df4510f7dc8a5d45247d1aab64a1",
+    "outputs/hetu-h100-accept/dma.py": "c1625db761b38daf5e78c8a358807d06c88d14f996e81d02dd80be68d11a3c0d",
+    "outputs/hetu-h100-accept/engine.py": "20a6c09952c4c9c3eac25cd73d6b5c86b5bc68b2f7298f1c5c04b1dfdf09a31e",
+    "outputs/hetu-h100-accept/evidence.json": "becbcdc7d9bcc69a412998f5a1092cf42de91a23574582b4d5e369fb0c08c7f4",
+    "outputs/hetu-h100-accept/evidence.py": "17512cef436c01272ed415bf169288df6364ee3c5a9c5647d32f96a28c47387c",
+    "outputs/hetu-h100-accept/fetch.py": "3896f0312416c281171836d4442c6853a267aa8145cbf0ccbd7ea3ef15c21b7f",
+    "outputs/hetu-h100-accept/ledger_check.py": "20da9b8d58e9656af728958864112b6172ac0d443f31fcf4b7ee00386b28b485",
+    "outputs/hetu-h100-accept/paircheck.py": "f3a9a220dde50977d7ef940b135074fafa7f109f5b24c256269a422f6ca76d11",
+    "outputs/hetu-h100-accept/result/profile.json": "6005a9bc83cc3507344ab952881271b1e0e5b1df567bfd86ec01c8f617421007",
+    "outputs/hetu-h100-accept/result/round/cert.packet": "c5960c5ffb5f42e5cf0bafa7a879f265ca7d4b71ed2c885aa548085ffc51fcde",
+    "outputs/hetu-h100-accept/result/round/payload.packet": "20324b94ca0002bd9da590ab862a92b8825fb4a36e2e0f32ba1bc5ba03fabb31",
+    "outputs/hetu-h100-accept/result/round/reg.packet": "211dc87c6a5a1275dc7913fea4bc9bd859878b31c3c091dfe311c33ab12e69c9",
+    "outputs/hetu-h100-accept/result/round/reveal.packet": "d33c76e51200f46e87750b3df93d38dc610c97464908a9c917e8013e1fc7ea08",
+    "outputs/hetu-h100-accept/result/round/sealed.json": "dae45ce448940bb242822d5bf16d697111c63505cb0125ba51aaf7d92fa39645",
+    "outputs/hetu-h100-accept/result/round/signal.json": "fb3dd2beea1a88d558808527acc46cf331e827315569d4f1e3d5df6e8542dadf",
+    "outputs/hetu-h100-accept/result/round/summary.json": "e8fc023c89b26e4b63de7b1cf20cf8ca783f37d628fa9bcd5e53b9eacc0b8f33",
+    "outputs/hetu-h100-accept/result/round/voteA.packet": "cf310c420d68d5a95380147323dd43bc154d05511e7b80b05045123a5fb717a4",
+    "outputs/hetu-h100-accept/result/round/voteB.packet": "33a490fc50bb5073ec9face4159447f067f0067c4cf835760b35655e0f80afb8",
+    "outputs/hetu-h100-accept/roundtrip.py": "84a78c9f42c1a1e92b5684369858fe8c821321fc0084934aca4762500c7243c0",
+    "outputs/hetu-h100-accept/rule.py": "0a848b8fa06fd89a5e3554af4929394f774e81ea507a3881696a6a0282c5cd36",
+    "outputs/hetu-h100-accept/stream/catalog.py": "3dc34f8adabc05005c381a71307cd5c6c1bd55b91228aa637538801038cdc306",
+    "outputs/hetu-h100-accept/stream/evidence.json": "13b5d563e20caa0e0339ced795faf2565468c13154c1b30a756cec20c736b1c7",
+    "outputs/hetu-h100-accept/stream/result/profile.json": "9c103f583c8d18a336f9eac1fc88f12d2d12265ba51659203734e5805f7e7090",
+    "outputs/hetu-h100-accept/stream/result/round/cert.packet": "7990fad402de40f69a86698bdb5be028ef0fb0387c47d1b05297d092257a06da",
+    "outputs/hetu-h100-accept/stream/result/round/payload.packet": "f6cf53399ec7884324d2c2791f7617bcdee204d6e209d3a00c0d155d1eed1cdd",
+    "outputs/hetu-h100-accept/stream/result/round/reg.packet": "0908198b395d1de1fb56bffeab1f4f24ba76a867142902c2e4d3399e77f8b2b3",
+    "outputs/hetu-h100-accept/stream/result/round/reveal.packet": "dbe1681fd50b12d7d04c907f17025e22b3ecb59c06bb6f7cee43973682ff5c40",
+    "outputs/hetu-h100-accept/stream/result/round/sealed.json": "6cdcbfe16edaf1cc660b8b3908b27f16bcf83d1c1bfdbbc261744edca5d32713",
+    "outputs/hetu-h100-accept/stream/result/round/signal.json": "c29fef03acf299666d9426b33e054518f5461e87111e035a2c77fe113cc64aa1",
+    "outputs/hetu-h100-accept/stream/result/round/summary.json": "55d802e4a47e7a92daab6d7d99d49375805f4b236363bfa4ca2d71705489340a",
+    "outputs/hetu-h100-accept/stream/result/round/voteA.packet": "7a550c9e6efeceab7417ccc8b2b511a61ed2fa8c252d1122528e8fe90e73956d",
+    "outputs/hetu-h100-accept/stream/result/round/voteB.packet": "2d55de38041e1001f5f9691ab3d3173b67d11eda2539715bf7345bc813de599f",
+    "outputs/hetu-h100-accept/stream/roundtrip.py": "a091dd7dce32e2d6fe176d16a53979f337d31da3ef4a6019904a586403f2c0f4",
+    "outputs/hetu-h100-accept/weights.json": "cbadb61576680c461e4804ca687f31c61c7aba11f95e8d7cb5aabb41301d5073",
+    "outputs/hetu-one-ticket/README.md": "29c26678445aad3efa5c28f01c2bdcfd7bbc9ab25d0d961c7ff1ff34aab34c39",
+    "outputs/hetu-pouw-security-v0.23/base/burst.json": "47aaccb38a6f6bbe15b3924b16bcee4e75d6ce7b0897541950b62b3feed94d06"
+  },
+  "pearl-pouw-analysis_sha256": {
+    "docs/mining-optimization-report.md": "a313604ffd0e7325915e2a76f3597803c79a4879da4b34d56d81294f79d15220",
+    "docs/problems/P01-any-matrix-mines.md": "ade8467220df97797d7ee83e3105f90fb0e72fc69c6d1a84e0851cf2f2307808",
+    "docs/problems/P02-mining-coverage.md": "c95de55e6f2d7ea0754852b0377b24fbecd99e2219143a389b7ca66bc0762f87",
+    "docs/problems/P03-useful-vs-pure.md": "ff9fb323d470f5449d7d3450a590efd7f3fc8d71d3469114f7e6604b57cae441",
+    "docs/problems/P04-rule-mismatch.md": "3ea4415e0b4dce94272c29b9064187bf96643a5f13f76538b54c4f30e857b456",
+    "docs/problems/P05-result-accuracy.md": "91a3bc7c92fe4ec4ee9eaaaa31ca85dc817916ed36f24e91a37ca3327534b7f7"
+  },
+  "pearl-pouw-analysis_P01_to_P05_commit": "c036af3348f07c574b5e206116f3002e930d0278",
+  "pearl_historical_code": "156ef9a8eb9dc7c74fab8c502598b8b53d4be7b1",
+  "web_references": [
+    "https://pearlresearch.ai/Pearl_Whitepaper.pdf",
+    "https://github.com/pearl-research-labs/pearl",
+    "https://github.com/pearl-research-labs/pips/blob/main/PIPS/pip-0003.md",
+    "https://github.com/pearl-research-labs/pearl/releases/tag/v1.6.2",
+    "https://docs.drand.love/docs/specification/"
+  ]
+}

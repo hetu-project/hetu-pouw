@@ -1,11 +1,34 @@
-# Hetu PoUW
+# Hetu PoUW · Aurelia
 
-Hetu PoUW explores how to verify and reward useful AI inference. This repository hosts proposals and reproducible benchmarks for technical review.
+A research proposal for rewarding useful AI inference. This branch includes a public-task protocol, H100 benchmarks and partial zero-knowledge proof experiments.
 
-## 方案与实验
+**评审结论**　公开任务协议以两个独立复核者的完整复算为计奖前提。隐私推理实验目前只验证了部分计算。尚未证明完整 32 层推理、随机评分和判档可用同一份零知识证明验证，也未实现这套联合证明的 10% 总开销目标。
 
-| 分支 | 内容 |
-| --- | --- |
-| [aurelia-dev](https://github.com/hetu-project/hetu-pouw/tree/aurelia-dev) | Aurelia 方案 · 公开任务协议、H100 基准测试、零知识证明原型与局限 |
+[协议评审稿 PDF](docs/protocol/Hetu-PoUW-v1.0-rc.1.pdf) · [核心协议](docs/protocol/protocol.md) · [技术附录](docs/protocol/appendix.md) · [Pearl 对比](docs/protocol/pearl.md) · [复现说明](benchmarks/README.md)
 
-主分支仅作为评审入口。各方案在独立分支维护。实验结果不构成生产环境的安全保证或计奖依据。
+## 方案
+
+1. 先锁定任务批次和提交记录。公开信标从 1,536 票中抽取 25 票，再选 7 个上下文，各生成 5 条评分分支。
+2. 两个复核者复算中签任务，核对原始推理结果和评分。整批通过验收后，同一条推理才具备基础档资格。应用任务还要通过预先固定的判分器才能升档。
+3. 宿主链负责终局确认和去重入账。当前提供协议 v1.0-rc.1 和模拟算例，未接入生产结算。
+
+## 证据与边界
+
+| 实验 | 最新记录 | 能支持的结论 |
+| --- | --- | --- |
+| [公开任务计量](docs/protocol/README.md) | 单批 15.72%，连续批 9.64%，整队列 8.89% | 同机双 H100 的历史口径，跨机生产成本待验 |
+| [32 层 KV 核对](benchmarks/hetu-kv-single/) | 两卡、两轮，增幅 5.91%–7.19% | 单次推理内核对缓存，外部验证者无法单凭它确认执行 |
+| [首层直接算术证明](benchmarks/hetu-direct/) | 两个位置、六个投影，热运行约 280 ms | 仅局部算术。保留的证明与时间对应缩放顺序修正前的样本 |
+| [998 行矩阵实验](benchmarks/hetu-panel/) | 每轮 2,043,904 个投影，精确乘法改变约 10.2% 的输出 | 直接替换原生分组累加会改变数值。这里的百分比是差异率，不是开销 |
+
+各项采用不同基线，不能直接相加。当前实验凭证不得单独用于发放奖励。
+
+## 快速复核
+
+准备 Python 3.9+、Go 1.26.10 和 Bash。首次运行 Go 测试需下载依赖。无需 GPU 即可复核公开算例、随附证明和计时统计。
+
+```bash
+bash scripts/check.sh
+```
+
+完整 GPU 回放受原始测试档案可用性限制。仓库不含模型权重、私有见证或线上密钥。
