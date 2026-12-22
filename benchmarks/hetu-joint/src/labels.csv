@@ -1,0 +1,33 @@
+id,language,target,answer,choice_A,choice_B,choice_C,choice_D
+zh01,zh,B,更换内衬,补发整箱,更换内衬,延后收货,取消订单
+zh02,zh,D,更正场次,增加座位,调整票价,暂停售票,更正场次
+zh03,zh,A,分区拣货,分区拣货,统一封箱,退回供货商,修改品名
+zh04,zh,C,更新导览,关闭入口,延长展期,更新导览,增加展品
+zh05,zh,D,移库登记,追加采购,报废处理,外借登记,移库登记
+zh06,zh,B,重录旁白,改写脚本,重录旁白,更换配乐,重做字幕
+zh07,zh,C,馆内阅览,普通借阅,馆际调拨,馆内阅览,开放复印
+zh08,zh,A,拆分配送,拆分配送,整单延期,自提改约,更换款式
+zh09,zh,A,校准色样,校准色样,调整刀模,减少页数,替换纸材
+zh10,zh,C,调整排班,购置设备,增加工位,调整排班,更换场地
+zh11,zh,B,补充索引,退回原稿,补充索引,缩减篇幅,调整版心
+zh12,zh,D,调整包装,替换原料,延长发酵,增加产量,调整包装
+zh13,zh,C,变更站点,增加班次,退还车票,变更站点,修改车型
+zh14,zh,A,清理重复,清理重复,合并分类,补充图片,翻译标题
+zh15,zh,D,补发材料,增加讲师,改用直播,取消报名,补发材料
+zh16,zh,B,统一计量,缩小样本,统一计量,增加渠道,延后汇总
+en01,en,D,Correct the manifest,Change the route,Replace the vehicle,Reschedule the pickup,Correct the manifest
+en02,en,B,Move the workshop indoors,Extend the opening hours,Move the workshop indoors,Offer an extra session,Change the workshop topic
+en03,en,C,Update the size guide,Add a new product,Restore the previous price,Update the size guide,Suspend online orders
+en04,en,A,Sort by return date,Sort by return date,Group by fabric type,Pack by costume color,Arrange by performer height
+en05,en,C,Repair the caption sequence,Order another display,Change the exhibition theme,Repair the caption sequence,Reduce the gallery lighting
+en06,en,D,Send assembly instructions,Arrange a collection,Issue a replacement item,Move the delivery date,Send assembly instructions
+en07,en,A,Reassign the recording room,Reassign the recording room,Recruit an additional host,Shorten the interview,Change the recording date
+en08,en,B,Rotate the stock,Replace the display shelves,Rotate the stock,Request a larger shipment,Change the package design
+en09,en,B,Separate the response groups,Add more survey questions,Separate the response groups,Remove the written comments,Reopen the survey
+en10,en,A,Adjust the playback speed,Adjust the playback speed,Replace the camera lens,Rewrite the demonstration,Add a second presenter
+en11,en,D,Correct the room signs,Raise the attendance limit,Combine the two courses,Cancel the afternoon class,Correct the room signs
+en12,en,C,Group by watering schedule,Change the plant variety,Replace all the containers,Group by watering schedule,Increase the delivery frequency
+en13,en,A,Restore the missing attachment,Restore the missing attachment,Change the submission deadline,Create a new entry category,Translate the announcement
+en14,en,C,Add a protective divider,Rebuild the entire model,Remove the moving parts,Add a protective divider,Replace the outer carton
+en15,en,B,Standardize the serving counts,Add more recipes,Standardize the serving counts,Remove the ingredient lists,Publish separate editions
+en16,en,D,Correct the meeting location,Reserve additional seats,Change the departure time,Switch to paper tickets,Correct the meeting location

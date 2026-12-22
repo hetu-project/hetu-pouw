@@ -1,0 +1,34 @@
+{
+  "dot": [
+    {"name":"cancel-exactly", "runs":[[1,"7e","7e"],[1,"fe","7e"]], "r":400, "s":100, "S":"0", "bits":"00000000"},
+    {"name":"cancel-with-residual", "runs":[[1,"78","78"],[1,"18","18"],[1,"78","f8"]], "r":0, "s":0, "S":"1024", "bits":"3b800000", "sequential_f32":"00000000"},
+    {"name":"negative-half-min-subnormal", "runs":[[1,"81","01"]], "r":-66, "s":-66, "S":"-1", "bits":"80000000"},
+    {"name":"negative-min-subnormal", "runs":[[1,"81","01"]], "r":-65, "s":-66, "S":"-1", "bits":"80000001"},
+    {"name":"dot-promote-to-normal", "runs":[[1,"50","50"],[1,"81","01"]], "r":-66, "s":-66, "S":"16777215", "bits":"00800000"},
+    {"name":"dot-last-finite", "runs":[[1,"50","50"],[1,"81","01"]], "r":61, "s":61, "S":"16777215", "bits":"7f7fffff"},
+    {"name":"dot-just-below-overflow", "runs":[[1,"58","58"],[1,"83","01"]], "r":60, "s":60, "S":"67108861", "bits":"7f7fffff"},
+    {"name":"dot-overflow-tie", "runs":[[1,"58","50"],[1,"81","01"]], "r":60, "s":61, "S":"33554431", "bits":"7f800000"},
+    {"name":"negative-overflow", "runs":[[1,"b8","38"]], "r":63, "s":65, "S":"-262144", "bits":"ff800000"},
+    {"name":"early-f32-too-low", "runs":[[1,"58","50"],[1,"01","05"]], "r":-67, "s":-67, "S":"33554437", "bits":"00400001", "via_f32":"00400000"},
+    {"name":"early-f32-too-high", "runs":[[1,"58","50"],[1,"01","0b"]], "r":-67, "s":-67, "S":"33554443", "bits":"00400001", "via_f32":"00400002"},
+    {"name":"first-length-f64-loss", "runs":[[171196,"7e","7e"],[1,"70","71"],[1,"01","01"]], "r":0, "s":0, "S":"9007199791611905", "bits":"51000001", "via_f64":"51000000"}
+  ],
+  "dyadic": [
+    {"name":"below-half", "n":"1", "power":-151, "bits":"00000000"},
+    {"name":"half", "n":"1", "power":-150, "bits":"00000000"},
+    {"name":"above-half", "n":"3", "power":-151, "bits":"00000001"},
+    {"name":"subnormal-tie-up", "n":"3", "power":-150, "bits":"00000002"},
+    {"name":"subnormal-tie-down", "n":"5", "power":-150, "bits":"00000002"},
+    {"name":"last-subnormal", "n":"8388607", "power":-149, "bits":"007fffff"},
+    {"name":"promote-to-normal", "n":"16777215", "power":-150, "bits":"00800000"},
+    {"name":"first-normal", "n":"1", "power":-126, "bits":"00800000"},
+    {"name":"normal-tie-down", "n":"16777217", "power":-24, "bits":"3f800000"},
+    {"name":"normal-tie-up", "n":"16777219", "power":-24, "bits":"3f800002"},
+    {"name":"carry-to-two", "n":"33554431", "power":-24, "bits":"40000000"},
+    {"name":"last-finite", "n":"16777215", "power":104, "bits":"7f7fffff"},
+    {"name":"above-last-finite", "n":"67108861", "power":102, "bits":"7f7fffff"},
+    {"name":"overflow-tie", "n":"33554431", "power":103, "bits":"7f800000"},
+    {"name":"negative-overflow-tie", "n":"-33554431", "power":103, "bits":"ff800000"},
+    {"name":"above-overflow-tie", "n":"67108863", "power":102, "bits":"7f800000"}
+  ]
+}

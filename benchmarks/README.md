@@ -14,6 +14,12 @@
 
 从仓库根目录执行 `python3 benchmarks/pearl-v1.6.3/verify.py`，即可离线核对 240 条记录、144 行 CSV 及主要比值。
 
+## 联合推理实验与离线复核
+
+[研究代码与 H100 复跑条件](hetu-joint/README.md) · [19 组配置](hetu-joint/analysis/tables/measurements.csv) · [调度回放](hetu-joint/analysis/budget.py)
+
+在仓库根目录单独运行 `python3 -B benchmarks/hetu-joint/verify.py`。需要 Python 3.10 或更高版本。默认校验包含算术、实验顺序和汇总表，不调用 GPU。原始计量日志的复核方法见实验说明。
+
 ## GPU 测试
 
 建议在独立 Linux 临时目录运行，避免覆盖归档的证明及计时。需要 H100、支持 sm_90a 的 nvcc、PyTorch 2.9.1+cu128、NumPy、safetensors。模型快照及分片哈希见 [runtime](runtime/weights.json)。自行确认模型访问和使用许可。以下命令从仓库根目录执行。
