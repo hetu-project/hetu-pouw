@@ -1,0 +1,1 @@
+{"max_spike_rows": 0, "arm": "fp8", "task": "mmlu", "n": 200, "acc": 0.635, "seconds": 8.5619637966156}

@@ -1,0 +1,7 @@
+RESULT att | 诚实对照 | 期望 accept | 通过 16/16 | 符合 true | 14.2s 0
+RESULT att | 整段随机编造(不跑模型) | 期望 reject | 通过 0/16 | 符合 true | 2.8s 16
+RESULT att | 跳过Q/K/V(真实值错位) | 期望 reject | 通过 0/16 | 符合 true | 2.9s 16
+RESULT att | 跳过O(真实值错位) | 期望 reject | 通过 0/16 | 符合 true | 2.6s 16
+RESULT att | 上一层输出换成别的token | 期望 reject | 通过 0/16 | 符合 true | 2.6s 16
+RESULT att | 残差输出改1个元素 | 期望 reject | 通过 1/16 | 符合 false | 3.4s 15
+RESULT att | 已知缺口:编造注意力输出y,其余照算 | 期望 gap | 通过 0/16 | 符合 true | 7.0s 1

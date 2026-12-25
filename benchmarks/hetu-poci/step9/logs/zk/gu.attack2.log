@@ -1,0 +1,5 @@
+RESULT gu | 整段随机编造(不跑模型) | 期望 reject | 通过 0/24 | 符合 true | 1.7s constraint #2529533 is not satisfied: 841227107 ⋅ 1 != 21888242871839275222246405745257275
+RESULT gu | 复用相邻token的结果 | 期望 reject | 通过 0/24 | 符合 true | 1.5s constraint #2529533 is not satisfied: 3373770257 ⋅ 1 != 2188824287183927522224640574525727
+RESULT gu | 夸大范数以放宽门槛 | 期望 reject | 通过 0/24 | 符合 true | 1.1s constraint #2529401 is not satisfied: 31844587101258213 ⋅ 1 != 218882428718392752222464057
+RESULT gu | 换用别的权重行 | 期望 reject | 通过 0/24 | 符合 true | 4.1s constraint #2529533 is not satisfied: 3972791515 ⋅ 1 != 2188824287183927522224640574525727
+RESULT gu | 偷工10%的通道 | 期望 rate | 通过 3/24 | 符合 true | 3.8s constraint #2529533 is not satisfied: 3901619855 ⋅ 1 != 2188824287183927522224640574525727

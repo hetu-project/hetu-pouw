@@ -1,0 +1,9 @@
+RESULT in | 诚实对照 | 期望 accept | 通过 24/24 | 符合 true | 1.3s 
+RESULT in | 整段词序列错位 | 期望 reject | 通过 0/24 | 符合 true | 1.0s constraint #157681 is not satisfied: 14623387224436051184936535231212308980370253458561935
+RESULT in | 词向量改1个元素 | 期望 reject | 通过 0/24 | 符合 true | 1.1s constraint #46437 is not satisfied: 101658381741493889217924374948049730002340423243672019
+RESULT in | 自己另出一道题,却声称是用户订单 | 期望 reject | 通过 0/24 | 符合 true | 4.3s constraint #23290 is not satisfied: 182929552433703060754539326843904125634664222144712468
+RESULT in | 把生成的词算成输入 | 期望 reject | 通过 0/24 | 符合 true | 1.2s constraint #23290 is not satisfied: 237215924173498210033371937808320073803134323729097535
+RESULT in | 换错词号(出示另一行的路径) | 期望 reject | 通过 0/24 | 符合 true | 1.1s constraint #46437 is not satisfied: 131695550115369520690271097041862126716259104619460400
+RESULT in | 诚实:查前缀的16个位置 | 期望 accept | 通过 24/24 | 符合 true | 1.1s 
+RESULT in | 旧记录改词不改模型输入,查前缀位置 | 期望 reject | 通过 0/24 | 符合 true | 1.0s constraint #157681 is not satisfied: 13246844603895135805611344338211553096436662642918668
+RESULT in | 对照:前缀的词向量也照实换(由后面各层抓) | 期望 gap | 通过 24/24 | 符合 true | 1.2s 

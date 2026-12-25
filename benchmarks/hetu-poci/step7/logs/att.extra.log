@@ -1,0 +1,3 @@
+RESULT att | 重抽攻击:查被改的行和被改的那个数 | 期望 gap | 通过 24/24 | 符合 true | 4.8s 
+RESULT att | 重抽攻击:查下一层(其余照抄原记录) | 期望 gap | 通过 0/24 | 符合 true | 0.9s constraint #1002003 is not satisfied: 4711261127617186017938994431524865 ⋅ 1 != 2188824287
+RESULT att | 随机中奖行写进记录 | 期望 reject | 通过 0/24 | 符合 true | 0.9s constraint #998012 is not satisfied: 66874810693831959342792299922724317953938389641338909

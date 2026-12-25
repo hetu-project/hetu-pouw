@@ -2,6 +2,10 @@
 
 从仓库根目录运行 `bash scripts/check.sh`。该脚本检查协议算例、读取保存的验证密钥与证明、重算各组统计，不执行模型。验证密钥属于实验设置。脚本不会验证历史任务签名或证明实验在指定硬件上执行。
 
+## Hetu PoCI
+
+[结果、目录和限制](hetu-poci/README.md)。离线核对：`python3 -B benchmarks/hetu-poci/verify.py`。
+
 ## 融合内核与 Pearl 同批量复测
 
 [评审报告](hetu-throughput/README.md) · [原始记录](hetu-throughput/raw/) · [字段和复现条件](hetu-throughput/RUNBOOK.md)

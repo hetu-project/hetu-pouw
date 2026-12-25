@@ -1,0 +1,5 @@
+=== RUN   TestCodes
+rows differing: silu*u 0 norm_attn 19 y 0 of 16384
+--- PASS: TestCodes (2.84s)
+PASS
+ok  	hetu.local/direct	2.938s

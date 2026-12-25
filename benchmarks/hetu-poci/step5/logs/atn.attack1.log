@@ -1,0 +1,6 @@
+RESULT atn | 对照:CPU按公式重算y | 期望 accept | 通过 24/24 | 符合 true | 6.5s 
+RESULT atn | 复用上一token的y | 期望 reject | 通过 0/24 | 符合 true | 1.2s constraint #2564312 is not satisfied: 393721005152928212982034250554023084033 ⋅ 1 != 21888
+RESULT atn | 换掉q'(与y不符) | 期望 reject | 通过 0/24 | 符合 true | 1.3s constraint #2564309 is not satisfied: 393721005139491019902070418435284664321 ⋅ 1 != 21888
+RESULT atn | 遮罩:漏掉1个历史 | 期望 reject | 通过 0/24 | 符合 true | 1.0s constraint #2020084 is not satisfied: 418 ⋅ 1 != 419
+RESULT atn | 提交后换历史(根不变) | 期望 reject | 通过 0/24 | 符合 true | 2.9s constraint #2563851 is not satisfied: 241787013456294991364096 ⋅ 1 != 14507128330709241660
+RESULT atn | 近似:只算最近128 | 期望 rate | 通过 0/24 | 符合 true | 1.1s constraint #2562385 is not satisfied: 393721005152695462415133245900266143745 ⋅ 1 != 21888

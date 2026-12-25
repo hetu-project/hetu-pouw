@@ -1,0 +1,13 @@
+RESULT in | 诚实对照 | 期望 accept | 通过 24/24 | 符合 true | 1.9s 
+RESULT in | 换掉抽中位置的词,模型输入不变 | 期望 reject | 通过 0/24 | 符合 true | 1.3s constraint #94081 is not satisfied: 119071564637940631615647339636588868433989825135232157
+RESULT in | 整段词序列错位 | 期望 reject | 通过 0/24 | 符合 true | 1.3s constraint #157649 is not satisfied: 11596988469443253070221243033895403836154376808659611
+RESULT in | 随机编造词向量行 | 期望 reject | 通过 0/24 | 符合 true | 1.3s constraint #46405 is not satisfied: 626470117019850917950997001717785761700973701727943911
+RESULT in | 词向量改1个元素 | 期望 reject | 通过 0/24 | 符合 true | 1.3s constraint #46405 is not satisfied: 679332961177984207956418399202333146861141549282693366
+RESULT in | 用别的词的词向量 | 期望 reject | 通过 0/24 | 符合 true | 1.3s constraint #46405 is not satisfied: 174865012428996906191147841197618956912139261426583130
+RESULT in | 自己另出一道题,却声称是用户订单 | 期望 reject | 通过 0/24 | 符合 true | 6.2s constraint #23258 is not satisfied: 176276480146720092450505346183232523882051145879160377
+RESULT in | 发给用户的回复与记录不同 | 期望 reject | 通过 0/24 | 符合 true | 1.4s constraint #30513 is not satisfied: 179153532015271540743060396130604288984568089644976987
+RESULT in | 把生成的词算成输入 | 期望 reject | 通过 0/24 | 符合 true | 1.6s constraint #23258 is not satisfied: 430967495802040626811709111751411061168230149915611418
+RESULT in | 用不存在的词号 | 期望 reject | 通过 0/24 | 符合 true | 1.4s constraint #157649 is not satisfied: 17113328649127736278016395683403938704814784373168476
+RESULT in | 换错词号(出示另一行的路径) | 期望 reject | 通过 0/24 | 符合 true | 1.5s constraint #46405 is not satisfied: 165471321987065726222346541774866861485349355321176647
+RESULT in | 提交后换词(根不变) | 期望 reject | 通过 0/24 | 符合 true | 1.6s constraint #39470 is not satisfied: 135748275785321184595883023802574600958800617396630340
+RESULT in | 偷工:只换1个词 | 期望 rate | 通过 23/24 | 符合 true | 1.8s constraint #173541 is not satisfied: 28569526719311551324669658765814794545373786578575478

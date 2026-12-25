@@ -1,0 +1,20 @@
+RESULT atn | 诚实对照 | 期望 accept | 通过 24/24 | 符合 true | 5.5s 
+RESULT atn | 对照:CPU按公式重算y | 期望 accept | 通过 24/24 | 符合 true | 4.7s 
+RESULT atn | 编造注意力输出y,其余照算(原缺口) | 期望 reject | 通过 0/24 | 符合 true | 1.1s constraint #2562532 is not satisfied: 393721005153186810636148712288760627201 ⋅ 1 != 21888
+RESULT atn | y真实值错位 | 期望 reject | 通过 0/24 | 符合 true | 1.1s constraint #2564310 is not satisfied: 393721005153131703586869603258404438017 ⋅ 1 != 21888
+RESULT atn | 复用上一token的y | 期望 reject | 通过 0/24 | 符合 true | 1.0s constraint #2564309 is not satisfied: 393721005150997862813058814067358040065 ⋅ 1 != 21888
+RESULT atn | 不算权重,直接平均 | 期望 reject | 通过 0/24 | 符合 true | 1.1s constraint #2564309 is not satisfied: 393721005153244466864733744921659310081 ⋅ 1 != 21888
+RESULT atn | y改1个元素(峰值的5%) | 期望 reject | 通过 0/24 | 符合 true | 1.0s constraint #2562343 is not satisfied: 393721005153235599082914098805351645185 ⋅ 1 != 21888
+RESULT atn | 换掉q'(与y不符) | 期望 reject | 通过 0/24 | 符合 true | 1.0s constraint #2564310 is not satisfied: 393721005148617779519748106073988399105 ⋅ 1 != 21888
+RESULT atn | 编造历史K/V,y不变 | 期望 reject | 通过 0/24 | 符合 true | 1.1s constraint #2564309 is not satisfied: 393721005127959105627656947984960061441 ⋅ 1 != 21888
+RESULT atn | 抬高Smax使权重归零 | 期望 reject | 通过 0/24 | 符合 true | 1.6s constraint #2561281 is not satisfied: 279633930120855553 ⋅ 1 != 21888242871839275222246405
+RESULT atn | 遮罩:漏掉1个历史 | 期望 reject | 通过 0/24 | 符合 true | 1.1s constraint #2020084 is not satisfied: 258 ⋅ 1 != 259
+RESULT atn | 遮罩:用未来token顶替 | 期望 reject | 通过 0/24 | 符合 true | 1.0s constraint #2019951 is not satisfied: 1 ⋅ 1 != 0
+RESULT atn | 改1个指数 | 期望 reject | 通过 0/24 | 符合 true | 1.1s constraint #2562568 is not satisfied: 635188431993539240394753 ⋅ 1 != 21888242871839275222
+RESULT atn | 提交后换历史(根不变) | 期望 reject | 通过 0/24 | 符合 true | 2.6s constraint #2562668 is not satisfied: 266886221109818191511553 ⋅ 1 != 21888242871839275222
+RESULT atn | 历史与y一起编造且自洽,但根用诚实的 | 期望 reject | 通过 0/24 | 符合 true | 4.1s constraint #110905 is not satisfied: 75455780509772926357382314953768774793084042441318059
+RESULT atn | 拿别的KV组来证 | 期望 reject | 通过 0/24 | 符合 true | 1.0s constraint #2563135 is not satisfied: 279774666623549441 ⋅ 1 != 21888242871839275222246405
+RESULT atn | 近似:只算后一半历史 | 期望 rate | 通过 0/24 | 符合 true | 0.9s constraint #2564310 is not satisfied: 393721005152677134789278008309360623617 ⋅ 1 != 21888
+RESULT atn | 近似:只算最近128 | 期望 rate | 通过 0/24 | 符合 true | 1.0s constraint #2564310 is not satisfied: 393721005153063187426545799080596996097 ⋅ 1 != 21888
+RESULT atn | 偷工:32个头里编造10% | 期望 rate | 通过 17/24 | 符合 true | 3.5s constraint #2564309 is not satisfied: 393721005153057485406910079979936022529 ⋅ 1 != 21888
+RESULT atn | 对照:历史与y一起编造(应由B段抓) | 期望 gap | 通过 24/24 | 符合 true | 4.7s 

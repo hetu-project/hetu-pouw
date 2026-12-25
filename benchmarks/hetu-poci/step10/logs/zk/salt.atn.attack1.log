@@ -1,0 +1,10 @@
+RESULT atn | 对照:CPU按公式重算y | 期望 accept | 通过 24/24 | 符合 true | 7.4s 
+RESULT atn | y真实值错位 | 期望 reject | 通过 0/24 | 符合 true | 1.2s constraint #2564310 is not satisfied: 393721005150699300484956729201479647233 ⋅ 1 != 21888
+RESULT atn | 不算权重,直接平均 | 期望 reject | 通过 0/24 | 符合 true | 1.3s constraint #2564310 is not satisfied: 393721005152791201714389278509013925889 ⋅ 1 != 21888
+RESULT atn | 换掉q'(与y不符) | 期望 reject | 通过 0/24 | 符合 true | 1.4s constraint #2564309 is not satisfied: 393721005152905840038343218844340846593 ⋅ 1 != 21888
+RESULT atn | 抬高Smax使权重归零 | 期望 reject | 通过 0/24 | 符合 true | 1.9s constraint #2561281 is not satisfied: 279633930120855553 ⋅ 1 != 21888242871839275222246405
+RESULT atn | 遮罩:用未来token顶替 | 期望 reject | 通过 0/24 | 符合 true | 1.3s constraint #2019975 is not satisfied: 1 ⋅ 1 != 0
+RESULT atn | 提交后换历史(根不变) | 期望 reject | 通过 0/24 | 符合 true | 3.6s constraint #2561858 is not satisfied: 910331028998438686556161 ⋅ 1 != 21888242871839275222
+RESULT atn | 拿别的KV组来证 | 期望 reject | 通过 0/24 | 符合 true | 1.2s constraint #2563131 is not satisfied: 279774662005620737 ⋅ 1 != 21888242871839275222246405
+RESULT atn | 近似:只算最近128 | 期望 rate | 通过 0/24 | 符合 true | 1.2s constraint #2564310 is not satisfied: 393721005152873474784468530078112808961 ⋅ 1 != 21888
+RESULT atn | 对照:历史与y一起编造(应由B段抓) | 期望 gap | 通过 24/24 | 符合 true | 5.5s 

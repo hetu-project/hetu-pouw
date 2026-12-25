@@ -1,0 +1,6 @@
+RESULT out | 诚实对照 | 期望 accept | 通过 24/24 | 符合 true | 14.5s 
+RESULT out | 输出随机词,并抬高它的打分 | 期望 reject | 通过 0/24 | 符合 true | 1.8s constraint #2424206 is not satisfied: 739344303019557310043442476683554063408198320129 ⋅ 1
+RESULT out | 最后一层的行换成上一个词的 | 期望 reject | 通过 0/24 | 符合 true | 1.9s constraint #2424206 is not satisfied: 739344303050244072373534887993911833425726144513 ⋅ 1
+RESULT out | 放大归一化系数1% | 期望 reject | 通过 0/24 | 符合 true | 1.9s constraint #2295946 is not satisfied: 581503075616298353 ⋅ 1 != 21888242871839275222246405
+RESULT out | 把输入长度报小 | 期望 reject | 通过 0/24 | 符合 true | 3.8s constraint #13950 is not satisfied: 789733156171212529023953410321856179368048988759478659
+RESULT out | 已知弱点:输出第2名,只压低第1名的打分 | 期望 gap | 通过 24/24 | 符合 true | 8.7s 

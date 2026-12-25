@@ -1,0 +1,26 @@
+{
+ "layer": 5,
+ "kind": "gate",
+ "header": "010000001f1e1d1c1b1a191817161514131211100f0e0d0c0b0a090807060504030201002222222222222222222222222222222222222222222222222222222222222222502300000cc3301b",
+ "key": "f6c0a21377de68201f388bb9d5b0fb2f20e5ee193ac3ab9e686e331c77dc68a0",
+ "hash_a": "64462f94cad899622f19d0ad27bf78b3c9891c6bda78e86d3300b0e2cf3efba3",
+ "hash_a_ticket": "64462f94cad899622f19d0ad27bf78b3c9891c6bda78e86d3300b0e2cf3efba3",
+ "hash_b_ticket": "cad9eb3941685ce38fe7cbc1ea0fe6e3e6dcd6e9c1f61c0e79f571a6450ee18c",
+ "hash_b_registered": "cad9eb3941685ce38fe7cbc1ea0fe6e3e6dcd6e9c1f61c0e79f571a6450ee18c",
+ "hash_b_ms": 2.600810956209898,
+ "rows": [
+  353,
+  361
+ ],
+ "cols": [
+  1794,
+  1795,
+  1802,
+  1803
+ ],
+ "m": 8192,
+ "pearl_verify": [
+  true,
+  "Mining solution verified successfully"
+ ]
+}

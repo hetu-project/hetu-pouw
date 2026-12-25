@@ -1,0 +1,4 @@
+RESULT bind | 随机矩阵中奖,拼进真实记录 | 期望 reject | 通过 0/24 | 符合 true | 2.6s constraint #229641 is not satisfied: 324458223109480618906073731748368111842 ⋅ 1 != 238558
+RESULT bind | 冒充别的序列 | 期望 reject | 通过 0/24 | 符合 true | 1.9s constraint #229641 is not satisfied: 184846905633909215428939764857979797691 ⋅ 1 != 293105
+RESULT bind | 提交后换记录(根不变) | 期望 reject | 通过 0/24 | 符合 true | 4.8s constraint #59947 is not satisfied: 157973428533501732167017337279116713242970968681936218
+RESULT bind | 对照:随机中奖行写进记录(应由投影电路抓) | 期望 gap | 通过 24/24 | 符合 true | 4.9s 

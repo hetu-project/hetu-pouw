@@ -1,0 +1,43 @@
+atn constraints 2958570 compile_s 10.057551774
+model_root 14317184427832035431339318326724524317945888114651477027000412650117829454166 s 4.722346651
+trace_root 2483144344459014458495224320231182509671258621043661675020770545309702059605 s 25.310748318999998
+honest 0 layer 25 token 37 err <nil> solve_s 1.308797776
+honest 1 layer 21 token 37 err <nil> solve_s 1.164553101
+honest 2 layer 20 token 37 err <nil> solve_s 1.140805984
+honest 3 layer 30 token 37 err <nil> solve_s 0.96996988
+honest 4 layer 9 token 37 err <nil> solve_s 1.043033698
+honest 5 layer 28 token 37 err <nil> solve_s 0.917113635
+honest 6 layer 21 token 37 err <nil> solve_s 0.859181866
+honest 7 layer 5 token 37 err <nil> solve_s 0.811577548
+honest 8 layer 11 token 37 err <nil> solve_s 1.021367294
+honest 9 layer 9 token 37 err <nil> solve_s 0.802314521
+honest 10 layer 11 token 37 err <nil> solve_s 0.813141459
+honest 11 layer 20 token 37 err <nil> solve_s 0.906236839
+honest 12 layer 7 token 37 err <nil> solve_s 0.785882939
+honest 13 layer 9 token 37 err <nil> solve_s 0.844609793
+honest 14 layer 16 token 37 err <nil> solve_s 0.854012634
+honest 15 layer 5 token 37 err <nil> solve_s 0.939846016
+honest 16 layer 24 token 37 err <nil> solve_s 0.974515542
+honest 17 layer 29 token 37 err <nil> solve_s 0.914028427
+honest 18 layer 9 token 37 err <nil> solve_s 0.855818651
+honest 19 layer 6 token 37 err <nil> solve_s 0.846906298
+honest 20 layer 5 token 37 err <nil> solve_s 0.722388383
+honest 21 layer 13 token 37 err <nil> solve_s 0.839503757
+honest 22 layer 6 token 37 err <nil> solve_s 1.033166747
+honest 23 layer 10 token 37 err <nil> solve_s 0.832580471
+honest 24 layer 27 token 37 err <nil> solve_s 1.079102105
+honest 25 layer 18 token 37 err <nil> solve_s 1.009270034
+honest 26 layer 8 token 37 err <nil> solve_s 0.827072424
+honest 27 layer 12 token 37 err <nil> solve_s 0.79037056
+honest 28 layer 15 token 37 err <nil> solve_s 0.782718324
+honest 29 layer 8 token 37 err <nil> solve_s 0.898428473
+honest 30 layer 25 token 37 err <nil> solve_s 0.783899898
+honest 31 layer 20 token 37 err <nil> solve_s 0.817466376
+honest 32 layer 28 token 37 err <nil> solve_s 0.783628073
+honest 33 layer 20 token 37 err <nil> solve_s 0.890850618
+honest 34 layer 26 token 37 err <nil> solve_s 0.968525204
+honest 35 layer 7 token 37 err <nil> solve_s 0.794570779
+honest 36 layer 20 token 37 err <nil> solve_s 0.892650103
+honest 37 layer 14 token 37 err <nil> solve_s 0.876470397
+honest 38 layer 9 token 37 err <nil> solve_s 0.809404783
+honest 39 layer 7 token 37 err <nil> solve_s 0.854703622

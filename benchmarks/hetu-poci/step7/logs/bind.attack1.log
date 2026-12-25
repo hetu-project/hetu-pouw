@@ -1,0 +1,6 @@
+RESULT bind | 诚实:随机抽查两行 | 期望 accept | 通过 24/24 | 符合 true | 5.8s 
+RESULT bind | 冒充别的层 | 期望 reject | 通过 0/24 | 符合 true | 2.1s constraint #229641 is not satisfied: 261983521908054621506216127006855090854 ⋅ 1 != 293105
+RESULT bind | 冒充别的序列 | 期望 reject | 通过 0/24 | 符合 true | 2.4s constraint #229641 is not satisfied: 184846905633909215428939764857979797691 ⋅ 1 != 293105
+RESULT bind | 改凭证里的 1 个码 | 期望 reject | 通过 0/24 | 符合 true | 2.2s constraint #229641 is not satisfied: 293105474954446969670762556020876194591 ⋅ 1 != 247858
+RESULT bind | 只有中奖两行是真的:查到其他行 | 期望 reject | 通过 0/24 | 符合 true | 1.5s constraint #229641 is not satisfied: 139656862347601076058615611703211852502 ⋅ 1 != 312197
+RESULT bind | 对照:随机中奖行写进记录(应由投影电路抓) | 期望 gap | 通过 0/24 | 符合 true | 0.8s constraint #459894 is not satisfied: 4711261427371640283668255593201665 ⋅ 1 != 21888242871

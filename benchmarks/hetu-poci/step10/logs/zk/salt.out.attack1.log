@@ -1,0 +1,9 @@
+RESULT out | 输出第二名的词 | 期望 reject | 通过 0/24 | 符合 true | 2.4s constraint #2296575 is not satisfied: 1 ⋅ 65503 != -34
+RESULT out | 输出随机词,并抬高它的打分 | 期望 reject | 通过 0/24 | 符合 true | 2.0s constraint #2424206 is not satisfied: 739344303019004393499702121876021006723534815233 ⋅ 1
+RESULT out | 打分编造,只算对输出词 | 期望 reject | 通过 0/24 | 符合 true | 2.1s constraint #2424208 is not satisfied: 739344303128438060471128919290403378225085415425 ⋅ 1
+RESULT out | 最后一层的行随机编造 | 期望 reject | 通过 0/24 | 符合 true | 1.9s constraint #2424206 is not satisfied: 739344303028550443564206776535969298488007589889 ⋅ 1
+RESULT out | 放大归一化系数1% | 期望 reject | 通过 0/24 | 符合 true | 1.6s constraint #2295946 is not satisfied: 5746690316347293504 ⋅ 1 != 2188824287183927522224640
+RESULT out | 换用别的输出头行 | 期望 reject | 通过 0/24 | 符合 true | 1.8s constraint #2424211 is not satisfied: 739344303138766146335362388357927950191356280833 ⋅ 1
+RESULT out | 提交后换打分(根不变) | 期望 reject | 通过 0/24 | 符合 true | 4.0s constraint #73872 is not satisfied: 592334117181100280858360497966087525752840765850592624
+RESULT out | 已知弱点:输出第2名,只压低第1名的打分 | 期望 gap | 通过 24/24 | 符合 true | 10.6s 
+RESULT out | 输出第1万名,压低前面全部打分 | 期望 rate | 通过 15/24 | 符合 true | 6.6s constraint #2424217 is not satisfied: 739344303138951069024263134458434846233913720833 ⋅ 1

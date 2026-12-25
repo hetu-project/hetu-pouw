@@ -1,0 +1,7 @@
+RESULT bind | 诚实:中奖的两行 | 期望 accept | 通过 24/24 | 符合 true | 7.5s 
+RESULT bind | 随机矩阵中奖,拼进真实记录 | 期望 reject | 通过 0/24 | 符合 true | 2.3s constraint #229641 is not satisfied: 324458223109480618906073731748368111842 ⋅ 1 != 238558
+RESULT bind | 冒充别的行号 | 期望 reject | 通过 0/24 | 符合 true | 2.2s constraint #229641 is not satisfied: 40903184279305387998336130694900043499 ⋅ 1 != 2931054
+RESULT bind | 换成别的区块头的凭证 | 期望 reject | 通过 0/24 | 符合 true | 2.6s constraint #229641 is not satisfied: 47851133675035997002970980337214189301 ⋅ 1 != 2931054
+RESULT bind | 提交后换记录(根不变) | 期望 reject | 通过 0/24 | 符合 true | 0.8s constraint #459894 is not satisfied: 4711261427371640283668255593201665 ⋅ 1 != 21888242871
+RESULT bind | 对照:只有中奖两行是真的,只查中奖行 | 期望 gap | 通过 24/24 | 符合 true | 4.2s 
+RESULT bind | 重抽攻击:查中奖行和被改的行 | 期望 gap | 通过 24/24 | 符合 true | 4.2s 

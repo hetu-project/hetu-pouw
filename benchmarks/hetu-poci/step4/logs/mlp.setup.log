@@ -1,0 +1,3 @@
+mlp compile 2351197 constraints 3061176 internal 7.987939638s
+mlp setup 1m26.487263111s vk 1faeda2ddbeed77a2a5a39309739009ed8b56d4e2f4bcb3aa1def0382ea76ddb
+mlp setup_with_io 1m28.015757911s

@@ -1,0 +1,9 @@
+RESULT in | 换掉抽中位置的词,模型输入不变 | 期望 reject | 通过 0/24 | 符合 true | 1.0s constraint #94113 is not satisfied: 124292084201318125407680162959439529641986721744433100
+RESULT in | 随机编造词向量行 | 期望 reject | 通过 0/24 | 符合 true | 0.9s constraint #46437 is not satisfied: 214852301404767325151848163051606298624224760572750288
+RESULT in | 用别的词的词向量 | 期望 reject | 通过 0/24 | 符合 true | 0.9s constraint #46437 is not satisfied: 157254798475920683469046701346399796875719891094256051
+RESULT in | 发给用户的回复与记录不同 | 期望 reject | 通过 0/24 | 符合 true | 0.9s constraint #30545 is not satisfied: 179627399519949450084703272415072811890556848539700777
+RESULT in | 用不存在的词号 | 期望 reject | 通过 0/24 | 符合 true | 0.9s constraint #46437 is not satisfied: 167900483112752372587720001638915440160004882392842448
+RESULT in | 提交后换词(根不变) | 期望 reject | 通过 0/24 | 符合 true | 1.0s constraint #39502 is not satisfied: 191362403602815057224872669558677190121045374570780267
+RESULT in | 旧记录直接报成新名额(只改公开前缀) | 期望 reject | 通过 0/24 | 符合 true | 0.2s constraint #13952 is not satisfied: 1 ⋅ 58230 != 4693
+RESULT in | 前缀只换1个词 | 期望 reject | 通过 0/24 | 符合 true | 0.2s constraint #13968 is not satisfied: 1 ⋅ 12129 != 12128
+RESULT in | 偷工:只换1个词 | 期望 rate | 通过 23/24 | 符合 true | 1.0s constraint #173573 is not satisfied: 40204699483791092639716522821293620296522862812920095

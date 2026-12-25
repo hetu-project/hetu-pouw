@@ -1,0 +1,27 @@
+{
+ "P": 448,
+ "out": {
+  "prefill": {
+   "rows": 1792,
+   "abs_err": 0.05515300364675435,
+   "rel_err": 0.011609129186937883,
+   "min_max_logit": 2.109375,
+   "argmax_gap": 0.1126794544404035,
+   "ties": 50
+  },
+  "decode": {
+   "rows": 260,
+   "abs_err": 0.04168250716830209,
+   "rel_err": 0.0015020723303892645,
+   "min_max_logit": 18.625,
+   "argmax_gap": 0.0,
+   "ties": 2
+  }
+ },
+ "attn_decode": {
+  "groups": 65536,
+  "max": 0.006365079179462099,
+  "reject": 0
+ },
+ "text": "To solve the problem, we need to follow the steps below:\n\n1. Calculate the total number of sheep that Seattle has.\n2. Calculate the total number of sheep that Charleston has.\n3. Calculate the total number of sheep that Toulouse has.\n4. Add up the total number of sheep that Toulouse, Charleston,"
+}

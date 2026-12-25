@@ -1,0 +1,6 @@
+=== RUN   TestPlant
+row 353 override true bad 0
+row 361 override true bad 0
+--- PASS: TestPlant (0.18s)
+PASS
+ok  	hetu.local/direct	0.237s

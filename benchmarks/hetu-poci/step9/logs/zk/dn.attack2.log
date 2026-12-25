@@ -1,0 +1,5 @@
+RESULT dn | 整段随机编造(不跑模型) | 期望 reject | 通过 0/24 | 符合 true | 3.7s constraint #7023899 is not satisfied: 84723400859 ⋅ 1 != 218882428718392752222464057452572
+RESULT dn | 复用相邻token的结果 | 期望 reject | 通过 0/24 | 符合 true | 3.8s constraint #7023899 is not satisfied: 85574547721 ⋅ 1 != 218882428718392752222464057452572
+RESULT dn | 夸大范数以放宽门槛 | 期望 reject | 通过 0/24 | 符合 true | 2.2s constraint #7023767 is not satisfied: 35539490536652828225 ⋅ 1 != 218882428718392752222464
+RESULT dn | 换用别的权重行 | 期望 reject | 通过 0/24 | 符合 true | 21.7s constraint #775761 is not satisfied: 20059217519295663728921465448329507564846174971649360
+RESULT dn | 偷工10%的通道 | 期望 rate | 通过 5/24 | 符合 true | 10.0s constraint #7023899 is not satisfied: 85629949312 ⋅ 1 != 218882428718392752222464057452572

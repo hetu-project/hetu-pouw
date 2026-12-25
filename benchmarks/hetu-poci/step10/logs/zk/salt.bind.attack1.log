@@ -1,0 +1,4 @@
+RESULT bind | 诚实:随机抽查两行 | 期望 accept | 通过 24/24 | 符合 true | 6.1s 
+RESULT bind | 冒充别的行号 | 期望 reject | 通过 0/24 | 符合 true | 2.6s constraint #229641 is not satisfied: 265515220837763945305263140189672412698 ⋅ 1 != 293105
+RESULT bind | 改凭证里的 1 个码 | 期望 reject | 通过 0/24 | 符合 true | 3.1s constraint #229641 is not satisfied: 293105474954446969670762556020876194591 ⋅ 1 != 999742
+RESULT bind | 对照:只有中奖两行是真的,只查中奖行 | 期望 gap | 通过 24/24 | 符合 true | 5.5s 

@@ -1,0 +1,7 @@
+RESULT att | 诚实对照 | 期望 accept | 通过 24/24 | 符合 true | 5.0s 
+RESULT att | 跳过Q/K/V(真实值错位) | 期望 reject | 通过 0/24 | 符合 true | 1.1s constraint #977070 is not satisfied: 61013271051191159433957735305827910094777705982213220
+RESULT att | 上一层输出换成别的token(重新提交) | 期望 reject | 通过 0/24 | 符合 true | 1.2s constraint #1002003 is not satisfied: 4711261126437063678231321830752257 ⋅ 1 != 2188824287
+RESULT att | 换用别的权重行 | 期望 reject | 通过 0/24 | 符合 true | 1.2s constraint #998011 is not satisfied: 66874810693831243239941420725788396863006632038975482
+RESULT att | k'未按位置旋转(直接用k) | 期望 reject | 通过 0/24 | 符合 true | 1.2s constraint #981560 is not satisfied: 61013271051191197220982582337385277911735987960060317
+RESULT att | k'/v整行编造(应付注意力电路) | 期望 reject | 通过 0/24 | 符合 true | 1.1s constraint #981560 is not satisfied: 61013271051188038532584346973751439662031967874385017
+RESULT att | 用别的位置的旋转表 | 期望 reject | 通过 0/24 | 符合 true | 1.1s constraint #978920 is not satisfied: 61013271051191196565874908979585710977533005444491102

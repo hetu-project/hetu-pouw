@@ -1,0 +1,19 @@
+mlp constraints 2354851 compile_s 8.39904261
+model_root 14317184427832035431339318326724524317945888114651477027000412650117829454166 s 5.220840878
+trace_root 20815597956408589733187535690641047235038409841421012436388555272488246372324 s 36.4623723
+honest 0 layer 20 token 311 err <nil> solve_s 4.083523677
+honest 1 layer 16 token 410 err <nil> solve_s 2.94143462
+honest 2 layer 15 token 60 err <nil> solve_s 1.949858713
+honest 3 layer 25 token 456 err <nil> solve_s 2.029555364
+honest 4 layer 31 token 31 err <nil> solve_s 1.353629927
+honest 5 layer 23 token 364 err <nil> solve_s 1.315637569
+honest 6 layer 16 token 329 err <nil> solve_s 1.309210344
+honest 7 layer 0 token 496 err <nil> solve_s 1.237936616
+honest 8 layer 6 token 388 err <nil> solve_s 1.270095199
+honest 9 layer 31 token 386 err <nil> solve_s 1.170450362
+honest 10 layer 6 token 395 err <nil> solve_s 1.282303327
+honest 11 layer 15 token 7 err <nil> solve_s 1.460847319
+honest 12 layer 29 token 434 err <nil> solve_s 1.402233908
+honest 13 layer 4 token 436 err <nil> solve_s 1.3468663140000001
+honest 14 layer 11 token 179 err <nil> solve_s 1.30817232
+honest 15 layer 27 token 406 err <nil> solve_s 1.062597596

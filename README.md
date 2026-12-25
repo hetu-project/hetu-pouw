@@ -6,6 +6,14 @@ A research proposal for rewarding useful AI inference. This branch includes a pu
 
 [协议评审稿 PDF](docs/protocol/Hetu-PoUW-v1.0-rc.1.pdf) · [核心协议](docs/protocol/protocol.md) · [技术附录](docs/protocol/appendix.md) · [Pearl 协议对比](docs/protocol/pearl.md) · [复现说明](benchmarks/README.md)
 
+## Hetu PoCI（新方向，研究原型）
+
+把奖励发给真实跑完的推理：先登记并质押，再用事后随机数抽查，用零知识证明验证，作假罚没。单机全流程已跑通，还没有上链。
+
+[白皮书 v2.0](docs/hetu-poci/whitepaper-core.md) · [与 hetu-chain 的四套合并方案和抗量子](docs/hetu-poci/merge-options.md) · [详细设计](docs/hetu-poci/design.md) · [H100 实测数据](benchmarks/hetu-poci/README.md)
+
+以下各节是此前 Aurelia 协议的实验，口径不同，不能与 PoCI 的数字直接相加。
+
 ## H100 同批量复测 · Pearl v1.6.3
 
 [完整评审报告](benchmarks/hetu-throughput/README.md) · [原始数据](benchmarks/hetu-throughput/raw/) · [CUDA 内核](benchmarks/hetu-throughput/fast.cu) · [复核说明](benchmarks/hetu-throughput/RUNBOOK.md)

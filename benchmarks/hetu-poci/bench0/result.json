@@ -1,0 +1,48 @@
+{
+ "A_fixed_channel": {
+  "trajectories": 20,
+  "accepted": 640,
+  "total": 640,
+  "forge_s_per_trajectory_python": 0.5834770798683167
+ },
+ "negative_controls": {
+  "control_unmodified": [],
+  "unregistered_weight": [
+   "weight_root",
+   "l1_dot"
+  ],
+  "wrong_item0": [
+   "silu_x_up_item0"
+  ],
+  "wrong_dot": [
+   "l1_dot",
+   "residual"
+  ],
+  "wrong_residual": [
+   "residual",
+   "rmsnorm"
+  ],
+  "wrong_norm": [
+   "rmsnorm"
+  ],
+  "post_commit_change": [
+   "trajectory_root"
+  ]
+ },
+ "B_channel_after_commit": {
+  "accepted": 4096,
+  "total": 4096,
+  "layers": 1,
+  "distinct_weight_rows": 256
+ },
+ "mac_per_batch": {
+  "honest_seven_projections": 57174604644352,
+  "A": 458752,
+  "A_ratio": 8.023702181302584e-09,
+  "B": 1879048192,
+  "B_ratio": 3.286508413461538e-05,
+  "C_full_MLP_one_token": 5637144576,
+  "C_ratio": 9.859525240384616e-05
+ },
+ "wall_s": 17.75324511528015
+}

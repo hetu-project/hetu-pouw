@@ -1,0 +1,3 @@
+gu compile 2934600 constraints 3169921 internal 49.227011251s
+gu setup 1m7.393826689s vk accac35a0de914bea0c87b3988e33313404b27911dcb4892062ebea2da82d4c7
+gu setup_with_io 1m9.927662516s

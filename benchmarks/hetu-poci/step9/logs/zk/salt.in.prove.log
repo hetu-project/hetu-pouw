@@ -1,0 +1,5 @@
+[INFO] ICICLE backend loaded from $ICICLE_BACKEND_INSTALL_DIR=/tmp/hetu-segments.TPAZa9Tz/ic/lib/backend
+prover device CUDA 0 visible 1
+PROVE in 0 layer 16 token 369 witness_ms 1699 prove_ms 2885 verify_ms 5.46 bytes 196 public_tamper_rejected 36/36
+PROVE in 1 layer 26 token 458 witness_ms 97 prove_ms 1370 verify_ms 8.93 bytes 196 public_tamper_rejected 36/36
+PROVE in 2 layer 7 token 211 witness_ms 110 prove_ms 1282 verify_ms 6.62 bytes 196 public_tamper_rejected 36/36

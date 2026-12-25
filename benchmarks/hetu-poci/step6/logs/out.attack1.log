@@ -1,0 +1,6 @@
+RESULT out | 输出第二名的词 | 期望 reject | 通过 0/24 | 符合 true | 3.0s constraint #2296168 is not satisfied: 1 ⋅ 65462 != -75
+RESULT out | 不算输出层,打分全部编造 | 期望 reject | 通过 0/24 | 符合 true | 2.0s constraint #2424206 is not satisfied: 739344303102236972394555086746002608218779418625 ⋅ 1
+RESULT out | 最后一层的行随机编造 | 期望 reject | 通过 0/24 | 符合 true | 1.8s constraint #2424206 is not satisfied: 739344303007523249220602764579199467222162472961 ⋅ 1
+RESULT out | 换用别的归一化行 | 期望 reject | 通过 0/24 | 符合 true | 2.1s constraint #2424206 is not satisfied: 739344303034434733512938675828738079046095601665 ⋅ 1
+RESULT out | 提交后换打分(根不变) | 期望 reject | 通过 0/24 | 符合 true | 4.1s constraint #73872 is not satisfied: 152323710781210578884599711213647783424341687535946616
+RESULT out | 输出第1万名,压低前面全部打分 | 期望 rate | 通过 15/24 | 符合 true | 9.5s constraint #2424217 is not satisfied: 739344303145190101186282718368126909968946298881 ⋅ 1

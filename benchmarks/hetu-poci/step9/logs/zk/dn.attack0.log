@@ -1,0 +1,6 @@
+RESULT dn | 诚实对照 | 期望 accept | 通过 24/24 | 符合 true | 38.3s 
+RESULT dn | 跳过矩阵乘(真实值错位) | 期望 reject | 通过 0/24 | 符合 true | 2.6s constraint #7023899 is not satisfied: 85522681974 ⋅ 1 != 218882428718392752222464057452572
+RESULT dn | 夸大峰值以放宽门槛 | 期望 reject | 通过 0/24 | 符合 true | 2.2s constraint #7023770 is not satisfied: 0 ⋅ 1 != 127826857173958413778944
+RESULT dn | 夸大平方和以放宽门槛 | 期望 reject | 通过 0/24 | 符合 true | 2.0s constraint #7023765 is not satisfied: 0 ⋅ 1 != 2083036663589658231441682847534401803566186
+RESULT dn | 提交后换数据(根不变) | 期望 reject | 通过 0/24 | 符合 true | 4.2s constraint #517504 is not satisfied: 17477207980003671720292189896830719501887956432824972
+RESULT dn | 只算最大的一半输入 | 期望 rate | 通过 17/24 | 符合 true | 19.1s constraint #7023899 is not satisfied: 85630463853 ⋅ 1 != 218882428718392752222464057452572

@@ -1,0 +1,9 @@
+RESULT out | 诚实对照 | 期望 accept | 通过 24/24 | 符合 true | 14.3s 
+RESULT out | 输出随机词 | 期望 reject | 通过 0/24 | 符合 true | 2.2s constraint #2423648 is not satisfied: 1 ⋅ 65492 != -45
+RESULT out | 不算输出层,打分全部编造 | 期望 reject | 通过 0/24 | 符合 true | 2.0s constraint #2424206 is not satisfied: 739344303078367462749644593548971551802976632833 ⋅ 1
+RESULT out | 最后一层的行换成上一个词的 | 期望 reject | 通过 0/24 | 符合 true | 1.8s constraint #2424206 is not satisfied: 739344303050848919701281796898353058517100789761 ⋅ 1
+RESULT out | 真正最高分写成无效数值 | 期望 reject | 通过 0/24 | 符合 true | 2.2s constraint #2328960 is not satisfied: 1 ⋅ 49552 != 218882428718392752222464057452572750885
+RESULT out | 换用别的归一化行 | 期望 reject | 通过 0/24 | 符合 true | 2.0s constraint #2424206 is not satisfied: 739344303052733023172442943890246771638089547777 ⋅ 1
+RESULT out | 把输入长度报小 | 期望 reject | 通过 0/24 | 符合 true | 3.4s constraint #13950 is not satisfied: 846852763495906544841815090567434646586473993703829316
+RESULT out | 偷工:编造30%的打分 | 期望 rate | 通过 0/24 | 符合 true | 1.3s constraint #2424208 is not satisfied: 739344303123495087267238744972590542000039657473 ⋅ 1
+RESULT out | 同上,但有人点名质询真正的第1名 | 期望 reject | 通过 0/24 | 符合 true | 1.4s constraint #2424208 is not satisfied: 739344303101426640695479666514247076800901414913 ⋅ 1

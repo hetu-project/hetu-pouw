@@ -1,0 +1,19 @@
+att constraints 1674765 compile_s 6.431907617
+model_root 14317184427832035431339318326724524317945888114651477027000412650117829454166 s 4.897824295
+trace_root 20726035126171970356880974496705883766394294193552037481463784563455381116348 s 18.760541685
+honest 0 layer 20 token 311 err <nil> solve_s 2.272729503
+honest 1 layer 16 token 410 err <nil> solve_s 1.186427097
+honest 2 layer 15 token 60 err <nil> solve_s 1.002570252
+honest 3 layer 25 token 456 err <nil> solve_s 1.47836592
+honest 4 layer 31 token 31 err <nil> solve_s 1.409900706
+honest 5 layer 23 token 364 err <nil> solve_s 1.168025281
+honest 6 layer 16 token 329 err <nil> solve_s 1.088924578
+honest 7 layer 0 token 496 err <nil> solve_s 1.007331303
+honest 8 layer 6 token 388 err <nil> solve_s 1.334258223
+honest 9 layer 31 token 386 err <nil> solve_s 1.217960244
+honest 10 layer 6 token 395 err <nil> solve_s 0.943711263
+honest 11 layer 15 token 7 err <nil> solve_s 1.350336685
+honest 12 layer 29 token 434 err <nil> solve_s 1.405532585
+honest 13 layer 4 token 436 err <nil> solve_s 1.353353694
+honest 14 layer 11 token 179 err <nil> solve_s 1.0272859
+honest 15 layer 27 token 406 err <nil> solve_s 1.447125344

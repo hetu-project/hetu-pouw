@@ -1,0 +1,14 @@
+RESULT mlp | 诚实对照 | 期望 accept | 通过 24/24 | 符合 true | 39.2s 
+RESULT mlp | 整段随机编造(不跑模型) | 期望 reject | 通过 0/24 | 符合 true | 6.1s constraint #1247369 is not satisfied: 6687481069383235185364240967322842340951957560496792
+RESULT mlp | 旧攻击:编造后只算对各1个通道 | 期望 reject | 通过 0/24 | 符合 true | 5.9s constraint #1247375 is not satisfied: 6687481069383235194118142789856589052928360025125568
+RESULT mlp | 跳过Gate/Up(真实值错位) | 期望 reject | 通过 0/24 | 符合 true | 5.8s constraint #1247369 is not satisfied: 6687481069383235190872498000524975984856794772835533
+RESULT mlp | 跳过Down(真实值错位) | 期望 reject | 通过 0/24 | 符合 true | 5.6s constraint #1276068 is not satisfied: 6687481069383080526873975347013269050710146955451370
+RESULT mlp | 复用相邻token的MLP结果 | 期望 reject | 通过 0/24 | 符合 true | 5.4s constraint #1247370 is not satisfied: 6687481069383235194765180945379307376340037234585834
+RESULT mlp | 残差输出改1个元素 | 期望 reject | 通过 0/24 | 符合 true | 5.2s constraint #1276883 is not satisfied: 4711261127617254403375301820153857 ⋅ 1 != 2188824287
+RESULT mlp | 对照:篡改mid但MLP全部照算(应由B段抓) | 期望 gap | 通过 24/24 | 符合 true | 38.5s 
+RESULT mlp | 激活行改1个码 | 期望 reject | 通过 0/24 | 符合 true | 5.9s constraint #1274209 is not satisfied: 4711261126984023503028848875798529 ⋅ 1 != 2188824287
+RESULT mlp | 放大激活尺度2% | 期望 reject | 通过 0/24 | 符合 true | 5.3s constraint #1276065 is not satisfied: 4711261127569193448528625487903425 ⋅ 1 != 2188824287
+RESULT mlp | 提交后换数据(根不变) | 期望 reject | 通过 0/24 | 符合 true | 15.1s constraint #516202 is not satisfied: 20130095633376696782945250096687339003534101570987518
+RESULT mlp | 换用别的权重行 | 期望 reject | 通过 0/24 | 符合 true | 5.2s constraint #1247369 is not satisfied: 6687481069383235194159954446952508718656026807520228
+RESULT mlp | 偷工10%的Gate/Up通道 | 期望 rate | 通过 15/24 | 符合 true | 24.1s constraint #1247388 is not satisfied: 6687481069383235191849931700378519995610500842601161
+RESULT mlp | 偷工30%的Gate/Up通道 | 期望 rate | 通过 7/24 | 符合 true | 19.8s constraint #1247369 is not satisfied: 6687481069383235192594294019565343265200142545663867

@@ -1,0 +1,69 @@
+official-v1.6.3-dummy
+{
+ "gpu": "NVIDIA H100 80GB HBM3",
+ "coverage_mac": 0.8076923076923077,
+ "op_mismatch_vs_w7_kernel": {
+  "gate_up": {
+   "pow": 0,
+   "cached": 0,
+   "torch": 684,
+   "torchB": 655,
+   "torchC": 0,
+   "n": 117440512
+  },
+  "down": {
+   "pow": 0,
+   "cached": 0,
+   "torch": 186,
+   "torchB": 187,
+   "torchC": 0,
+   "n": 33554432
+  }
+ },
+ "pow_repeat": {
+  "bit_equal": true,
+  "equal_fraction": 1.0
+ },
+ "pow_other_header": {
+  "bit_equal": true,
+  "equal_fraction": 1.0
+ },
+ "replay_without_pow": {
+  "bit_equal": true,
+  "equal_fraction": 1.0
+ },
+ "formula": "torchC",
+ "replay_plain_torch": {
+  "bit_equal": true,
+  "equal_fraction": 1.0
+ },
+ "replay_batch1_without_pow": {
+  "bit_equal": true,
+  "equal_fraction": 1.0
+ },
+ "replay_other_neighbours": {
+  "bit_equal": true,
+  "equal_fraction": 1.0
+ },
+ "ref_hash": "05c9cd0b00bde793bfc03b6a083fd8011d1ccb5489a0270f5563f82b408da459",
+ "quality_128": {
+  "native": {
+   "choice_correct": 128,
+   "first_token_same_as_native": 128
+  },
+  "w7": {
+   "choice_correct": 128,
+   "first_token_same_as_native": 128
+  },
+  "cached": {
+   "choice_correct": 128,
+   "first_token_same_as_native": 128
+  }
+ },
+ "decode64": {
+  "pow_vs_w7_token_diff": 0,
+  "w7_vs_native_fp8_token_diff": 895,
+  "first_divergence_median": 5,
+  "tokens": 1024
+ }
+}

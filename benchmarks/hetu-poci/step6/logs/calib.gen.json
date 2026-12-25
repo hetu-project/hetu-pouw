@@ -1,0 +1,27 @@
+{
+ "P": 448,
+ "out": {
+  "prefill": {
+   "rows": 1792,
+   "abs_err": 0.045939871631534374,
+   "rel_err": 0.003024847514833539,
+   "min_max_logit": 8.8125,
+   "argmax_gap": 0.0688521635434114,
+   "ties": 53
+  },
+  "decode": {
+   "rows": 260,
+   "abs_err": 0.03383148305793726,
+   "rel_err": 0.0014953141683066193,
+   "min_max_logit": 20.75,
+   "argmax_gap": 0.03113057196132374,
+   "ties": 2
+  }
+ },
+ "attn_decode": {
+  "groups": 65536,
+  "max": 0.009585278202359531,
+  "reject": 0
+ },
+ "text": "Let's solve the last problem step by step.\n\n**Problem:** Carla is downloading a 200 GB file. Normally she can download 2 GB/minute, but 40% of the way through the download, Windows forces a restart to install updates, which takes 20 minutes. Then Carla has to restart the download."
+}

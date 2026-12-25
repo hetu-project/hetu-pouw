@@ -1,0 +1,221 @@
+[   0.1s] finger 就绪
+[   9.8s] miner 就绪
+[   9.8s] checker 就绪
+[   9.8s] prover 就绪
+[  10.3s] 验证者自己算出的模型根 1fa73d3d67042e83 首尾根 245acaeaf60164ed
+[  10.8s] 出块 高度 101 出块人 A 抽奖 31 次
+[  11.3s] 出块 高度 102 出块人 B 抽奖 25 次
+[  12.9s] 诚实矿工 A 登记, 根 1365f0de258917e7
+[  14.3s] 诚实矿工 B 登记, 根 4ca6cb50cef93e8b
+[  16.3s] Down 只算一半输入 登记, 根 0e7e0359b820eb9d
+[  16.3s] 抄 A 的记录 登记, 根 14351127552e672e
+[  17.8s] 换掉回复内容 登记, 根 a10d91909c33d1a7
+[  19.2s] 抽中后不交证明 登记, 根 eb7bfe16d51e8903
+[  20.7s] 承诺后换数据 登记, 根 8618528184819e43
+[  21.1s] 出块 高度 103 出块人 A 抽奖 7 次
+[  21.5s] 出块 高度 104 出块人 B 抽奖 4 次
+[  61.4s] 诚实矿工 A 重放逐位一致 承诺 [0, 1, 2, 3]
+[  82.4s] 诚实矿工 B 重放逐位一致 承诺 [0, 2]
+[ 112.2s] Down 只算一半输入 重放逐位一致 承诺 [0, 2, 3]
+[ 138.6s] 抄 A 的记录 沿用 A 的数据 承诺 [0, 1, 2, 3]
+[ 182.6s] 换掉回复内容 重放逐位一致 承诺 [0, 1, 2, 3]
+[ 230.3s] 承诺后换数据 重放逐位一致 承诺 [0, 1, 2, 3]
+[ 230.6s] 出块 高度 105 出块人 A 抽奖 19 次
+[ 230.8s] 出块 高度 106 出块人 B 抽奖 16 次
+[ 250.4s] 诚实矿工 A 抽查 7: 5 份证明通过
+[ 266.6s] 诚实矿工 A 抽查 1: 5 份证明通过
+[ 282.8s] 诚实矿工 A 抽查 0: 5 份证明通过
+[ 293.1s] 诚实矿工 A 抽查 3: 5 份证明通过
+[ 305.5s] 诚实矿工 A 抽查 4: 5 份证明通过
+[ 318.4s] 诚实矿工 A 抽查 6: 5 份证明通过
+[ 335.1s] 诚实矿工 A 抽查 2: 5 份证明通过
+[ 347.0s] 诚实矿工 A 抽查 5: 5 份证明通过
+[ 364.3s] 诚实矿工 B 抽查 2: 5 份证明通过
+[ 374.0s] 诚实矿工 B 抽查 3: 5 份证明通过
+[ 386.6s] 诚实矿工 B 抽查 5: 5 份证明通过
+[ 399.8s] 诚实矿工 B 抽查 6: 5 份证明通过
+[ 412.1s] 诚实矿工 B 抽查 7: 5 份证明通过
+[ 431.1s] 诚实矿工 B 抽查 0: 5 份证明通过
+[ 442.7s] 诚实矿工 B 抽查 1: 5 份证明通过
+[ 454.5s] 诚实矿工 B 抽查 4: 5 份证明通过
+[ 463.0s] Down 只算一半输入 抽查 2: 第 2 次抽查 mlp 出不了证明
+[ 480.0s] 抄 A 的记录 抽查 0: in 证明不通过: pairing doesn't match
+[ 487.9s] 换掉回复内容 抽查 3: 第 3 次抽查 in 出不了证明
+[ 505.4s] 承诺后换数据 抽查 5: in 证明不通过: pairing doesn't match
+[ 505.6s] 出块 高度 107 出块人 A 抽奖 10 次
+[ 505.8s] 出块 高度 108 出块人 B 抽奖 9 次
+[ 506.0s] 出块 高度 109 出块人 A 抽奖 3 次
+[ 506.2s] 出块 高度 110 出块人 B 抽奖 1 次
+[ 506.5s] 出块 高度 111 出块人 A 抽奖 21 次
+{
+ "proofs": {},
+ "blocks": [
+  {
+   "draws": 31,
+   "mine_ms": 399,
+   "check_ms": 11
+  },
+  {
+   "draws": 25,
+   "mine_ms": 434,
+   "check_ms": 7
+  },
+  {
+   "draws": 7,
+   "mine_ms": 345,
+   "check_ms": 12
+  },
+  {
+   "draws": 4,
+   "mine_ms": 397,
+   "check_ms": 10
+  },
+  {
+   "draws": 19,
+   "mine_ms": 263,
+   "check_ms": 7
+  },
+  {
+   "draws": 16,
+   "mine_ms": 181,
+   "check_ms": 11
+  },
+  {
+   "draws": 10,
+   "mine_ms": 170,
+   "check_ms": 9
+  },
+  {
+   "draws": 9,
+   "mine_ms": 183,
+   "check_ms": 6
+  },
+  {
+   "draws": 3,
+   "mine_ms": 164,
+   "check_ms": 8
+  },
+  {
+   "draws": 1,
+   "mine_ms": 148,
+   "check_ms": 6
+  },
+  {
+   "draws": 21,
+   "mine_ms": 236,
+   "check_ms": 10
+  }
+ ],
+ "bad_block_rejected": 33,
+ "infer_ms": [
+  1499.9909889884293,
+  1390.7323807943612,
+  1832.9319760669023,
+  1372.1899308729917,
+  1356.1646069865674,
+  1368.784167105332
+ ],
+ "text": {
+  "A": "Let's solve the last problem step by step.\n\nCarla is downloading a 200 GB file. ",
+  "B": "Let's solve the last problem step by step.\n\nCarla is downloading a 200 GB file. ",
+  "half": "To solve the last problem, we need to follow the order of operations and perform",
+  "fake": "Let's solve the last problem step by step.\n\n**Problem:** Sandra's neighbor gives",
+  "silent": "Let's solve the last problem step by step.\n\n**Problem:** Sandra's neighbor gives",
+  "swap": "Let's solve the last problem step by step.\n\n**Problem:** Sandra's neighbor gives"
+ },
+ "double_register": "拒绝: 这个高度已登记过",
+ "reused_proof": {
+  "tried": 16,
+  "accepted": 0
+ },
+ "double_claim": "拒绝: 已经领过奖",
+ "result": {
+  "诚实矿工 A": {
+   "state": "paid",
+   "audits_ok": 8,
+   "reward": 500.0,
+   "why": ""
+  },
+  "诚实矿工 B": {
+   "state": "paid",
+   "audits_ok": 8,
+   "reward": 500.0,
+   "why": ""
+  },
+  "Down 只算一半输入": {
+   "state": "slashed",
+   "audits_ok": 0,
+   "reward": 0,
+   "why": "第 2 次抽查 mlp 出不了证明"
+  },
+  "抄 A 的记录": {
+   "state": "slashed",
+   "audits_ok": 0,
+   "reward": 0,
+   "why": "in 证明不通过: pairing doesn't match"
+  },
+  "换掉回复内容": {
+   "state": "slashed",
+   "audits_ok": 0,
+   "reward": 0,
+   "why": "第 3 次抽查 in 出不了证明"
+  },
+  "抽中后不交证明": {
+   "state": "slashed",
+   "audits_ok": 0,
+   "reward": 0,
+   "why": "不交证明"
+  },
+  "承诺后换数据": {
+   "state": "slashed",
+   "audits_ok": 0,
+   "reward": 0,
+   "why": "in 证明不通过: pairing doesn't match"
+  }
+ },
+ "burn": 25,
+ "base_blocks": {
+  "A": 6,
+  "B": 5
+ },
+ "ms": {
+  "tree_ms": {
+   "median": 6819,
+   "max": 7184,
+   "n": 21
+  },
+  "prove_in": {
+   "median": 420,
+   "max": 727,
+   "n": 19
+  },
+  "prove_mlp": {
+   "median": 2497,
+   "max": 3295,
+   "n": 18
+  },
+  "prove_att": {
+   "median": 2071,
+   "max": 2510,
+   "n": 18
+  },
+  "prove_atn": {
+   "median": 2218,
+   "max": 2782,
+   "n": 18
+  },
+  "prove_out": {
+   "median": 4001,
+   "max": 4498,
+   "n": 18
+  },
+  "verify_us": {
+   "median": 3748,
+   "max": 6096,
+   "n": 101
+  }
+ },
+ "height": 111,
+ "seconds": 506.51974606513977,
+ "all_as_expected": true
+}

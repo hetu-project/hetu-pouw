@@ -1,0 +1,7 @@
+RESULT atn | 诚实对照 | 期望 accept | 通过 24/24 | 符合 true | 8.7s 
+RESULT atn | y真实值错位 | 期望 reject | 通过 0/24 | 符合 true | 1.3s constraint #2564310 is not satisfied: 393721005153092884193044860950521315329 ⋅ 1 != 21888
+RESULT atn | y改1个元素(峰值的5%) | 期望 reject | 通过 0/24 | 符合 true | 1.4s constraint #2562310 is not satisfied: 393721005153022169507395920800069451777 ⋅ 1 != 21888
+RESULT atn | 抬高Smax使权重归零 | 期望 reject | 通过 0/24 | 符合 true | 2.2s constraint #2561281 is not satisfied: 279633930120855553 ⋅ 1 != 21888242871839275222246405
+RESULT atn | 改1个指数 | 期望 reject | 通过 0/24 | 符合 true | 1.6s constraint #2562568 is not satisfied: 911190393048496953360384 ⋅ 1 != 21201162126631261280
+RESULT atn | 近似:只算后一半历史 | 期望 rate | 通过 0/24 | 符合 true | 1.2s constraint #2564309 is not satisfied: 393721005153132399717638195255904829441 ⋅ 1 != 21888
+RESULT atn | 对照:历史与y一起编造(应由B段抓) | 期望 gap | 通过 24/24 | 符合 true | 3.7s 

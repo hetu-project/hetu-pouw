@@ -1,0 +1,97 @@
+{
+ "nbits": "0x1b30c30c",
+ "win_rate_target": 0.08333333333333333,
+ "inference_ms": 220.9935736221572,
+ "record_matches_batch": true,
+ "redraw_by_header": {
+  "draws": 32,
+  "wins": 3,
+  "ms_per_draw": 2.0390780409798026,
+  "layer": 5,
+  "kind": "gate",
+  "header": "010000001f1e1d1c1b1a191817161514131211100f0e0d0c0b0a090807060504030201002222222222222222222222222222222222222222222222222222222222222222070400000cc3301b",
+  "key": "508bee9f7da8e85f74caa05f6409a46f74313090c89fae6445f862fe91866500",
+  "hash_a": "1f33017bece1b8e7488ec9c3a40f82dc1cab7400059e64098c947e5df5c5815f",
+  "hash_a_ticket": "1f33017bece1b8e7488ec9c3a40f82dc1cab7400059e64098c947e5df5c5815f",
+  "hash_b_ticket": "d1214ba4ed88d8b757408882088a695d745828ff8b05e42978849123e447b701",
+  "hash_b_registered": "d1214ba4ed88d8b757408882088a695d745828ff8b05e42978849123e447b701",
+  "hash_b_ms": 9.996806969866157,
+  "rows": [
+   308,
+   316
+  ],
+  "cols": [
+   10752,
+   10753,
+   10760,
+   10761
+  ],
+  "m": 8192,
+  "pearl_verify": [
+   true,
+   "Mining solution verified successfully"
+  ]
+ },
+ "usable_tweaks_one_row": 968,
+ "redraw_by_tweak": {
+  "draws": 399,
+  "wins": 19,
+  "ms_per_draw": 2.199940150603652,
+  "layer": 5,
+  "kind": "gate",
+  "header": "010000001f1e1d1c1b1a191817161514131211100f0e0d0c0b0a090807060504030201002222222222222222222222222222222222222222222222222222222222222222050000000cc3301b",
+  "key": "b36c7275ea881206e66e0f03ac87f59d8876e7ad6f30744550475f20aee8b656",
+  "hash_a": "6aeda3b4c9b5aed085b2c6e1ce77efc90f0e300d6e89d35de8f5861b4b7452b2",
+  "hash_a_ticket": "6aeda3b4c9b5aed085b2c6e1ce77efc90f0e300d6e89d35de8f5861b4b7452b2",
+  "hash_b_ticket": "394ab02aa3e82b265e1363b0f78577236541911b87232b707e5fcbbeff3054ec",
+  "hash_b_registered": "394ab02aa3e82b265e1363b0f78577236541911b87232b707e5fcbbeff3054ec",
+  "hash_b_ms": 2.3872200399637222,
+  "rows": [
+   288,
+   296
+  ],
+  "cols": [
+   262,
+   263,
+   270,
+   271
+  ],
+  "m": 8192,
+  "pearl_verify": [
+   true,
+   "Mining solution verified successfully"
+  ],
+  "token": 37,
+  "channel": 1951,
+  "ulp": -2
+ },
+ "random_matrix": {
+  "draws": 41,
+  "wins": 3,
+  "ms_per_draw": 1.9909101538360119,
+  "layer": 5,
+  "kind": "gate",
+  "header": "010000001f1e1d1c1b1a191817161514131211100f0e0d0c0b0a090807060504030201002222222222222222222222222222222222222222222222222222222222222222502300000cc3301b",
+  "key": "f6c0a21377de68201f388bb9d5b0fb2f20e5ee193ac3ab9e686e331c77dc68a0",
+  "hash_a": "64462f94cad899622f19d0ad27bf78b3c9891c6bda78e86d3300b0e2cf3efba3",
+  "hash_a_ticket": "64462f94cad899622f19d0ad27bf78b3c9891c6bda78e86d3300b0e2cf3efba3",
+  "hash_b_ticket": "cad9eb3941685ce38fe7cbc1ea0fe6e3e6dcd6e9c1f61c0e79f571a6450ee18c",
+  "hash_b_registered": "cad9eb3941685ce38fe7cbc1ea0fe6e3e6dcd6e9c1f61c0e79f571a6450ee18c",
+  "hash_b_ms": 2.600810956209898,
+  "rows": [
+   353,
+   361
+  ],
+  "cols": [
+   1794,
+   1795,
+   1802,
+   1803
+  ],
+  "m": 8192,
+  "pearl_verify": [
+   true,
+   "Mining solution verified successfully"
+  ]
+ }
+}

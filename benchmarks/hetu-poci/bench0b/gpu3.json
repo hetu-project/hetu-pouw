@@ -1,0 +1,64 @@
+{
+ "gpu": "NVIDIA H100 80GB HBM3",
+ "torch": "2.11.0+cu130",
+ "ref_hash": "f500fb1a549f0af6f7cb57baaddacb0cd0606ce42f169579770a5c3a3bc3e30b",
+ "same_process_x3": [
+  {
+   "bit_equal": true,
+   "first_diff_layer": null,
+   "equal_fraction": 1.0
+  },
+  {
+   "bit_equal": true,
+   "first_diff_layer": null,
+   "equal_fraction": 1.0
+  },
+  {
+   "bit_equal": true,
+   "first_diff_layer": null,
+   "equal_fraction": 1.0
+  }
+ ],
+ "reversed_batch_order": {
+  "bit_equal": true,
+  "first_diff_layer": null,
+  "equal_fraction": 1.0
+ },
+ "same_slot_other_neighbours": {
+  "bit_equal": true,
+  "first_diff_layer": null,
+  "equal_fraction": 1.0
+ },
+ "batch_8": {
+  "bit_equal": true,
+  "first_diff_layer": null,
+  "equal_fraction": 1.0
+ },
+ "batch_4": {
+  "bit_equal": true,
+  "first_diff_layer": null,
+  "equal_fraction": 1.0
+ },
+ "batch_1": {
+  "bit_equal": true,
+  "first_diff_layer": null,
+  "equal_fraction": 1.0
+ },
+ "length_256_prefix": {
+  "bit_equal": true,
+  "first_diff_layer": null,
+  "equal_fraction": 1.0
+ },
+ "decode32_repeat": {
+  "tokens_equal": true,
+  "bit_equal": true,
+  "first_diff_layer": null,
+  "equal_fraction": 1.0
+ },
+ "decode_replayed_as_single_prefill": {
+  "bit_equal": false,
+  "first_diff_layer": 0,
+  "equal_fraction": 0.034402742981910706
+ },
+ "decode_hash": "414520259fdc20f500aec63862ce8233301f847a9145ef559b0dbfa6074ff37c"
+}

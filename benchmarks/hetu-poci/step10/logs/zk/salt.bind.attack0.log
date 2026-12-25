@@ -1,0 +1,5 @@
+RESULT bind | 诚实:中奖的两行 | 期望 accept | 通过 24/24 | 符合 true | 6.1s 
+RESULT bind | 冒充别的层 | 期望 reject | 通过 0/24 | 符合 true | 1.9s constraint #229641 is not satisfied: 9366495747682212029358222440600702727 ⋅ 1 != 29310547
+RESULT bind | 换成别的区块头的凭证 | 期望 reject | 通过 0/24 | 符合 true | 3.1s constraint #229641 is not satisfied: 47851133675035997002970980337214189301 ⋅ 1 != 2931054
+RESULT bind | 只有中奖两行是真的:查到其他行 | 期望 reject | 通过 0/24 | 符合 true | 1.8s constraint #229641 is not satisfied: 141896156683355201640056852793633514093 ⋅ 1 != 312197
+RESULT bind | 重抽攻击:查中奖行和被改的行 | 期望 gap | 通过 24/24 | 符合 true | 4.9s 

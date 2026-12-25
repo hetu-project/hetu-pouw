@@ -1,0 +1,62 @@
+PASS 0
+changed reason constraint #87266 is not satisfied: 393721005153247991852879500071720189953 ⋅ 1 != 21888242871839275222246405745257275088548364400416034343698204186507089018881
+changed rejected 0
+changed reason constraint #87679 is not satisfied: 1 ⋅ 16004 != 16005
+changed rejected 1
+changed reason constraint #277640 is not satisfied: 7608821623763671235069891447920829696461392423004583651316647311790047233 ⋅ 1 != 21888242871839275208794626140648223729704021971330669761029287844119593353217
+changed rejected 2
+changed reason constraint #276877 is not satisfied: 16416 ⋅ 1 != 16417
+changed rejected 3
+changed reason constraint #506251 is not satisfied: 12490975656544845674223832633162008952660266931791230131333522900123998515530 ⋅ 1 != 16040054970865568080444635968615721696846610102984200374995474949572139888719
+changed rejected 4
+changed reason constraint #508122 is not satisfied: 8943146515347126190722300433287172915087024552036494992970653647601867201833 ⋅ 1 != 21013030117512613540547075236448465422255399750833695057254527376499984242762
+changed rejected 5
+changed reason constraint #510551 is not satisfied: 14171340580510910857012948091211167791048474960983768743869209705109846263327 ⋅ 1 != 15713644666216573481651720677079446890047911106751076465333347352279114415780
+changed rejected 6
+random reason constraint #88107 is not satisfied: 1 ⋅ 0 != 1
+random rejected 0
+random reason constraint #88107 is not satisfied: 1 ⋅ 0 != 1
+random rejected 1
+random reason constraint #88107 is not satisfied: 1 ⋅ 0 != 1
+random rejected 2
+random reason constraint #88107 is not satisfied: 1 ⋅ 0 != 1
+random rejected 3
+random reason constraint #88107 is not satisfied: 1 ⋅ 0 != 1
+random rejected 4
+random reason constraint #88107 is not satisfied: 1 ⋅ 0 != 1
+random rejected 5
+random reason constraint #88107 is not satisfied: 1 ⋅ 0 != 1
+random rejected 6
+random reason constraint #88107 is not satisfied: 1 ⋅ 0 != 1
+random rejected 7
+PASS 1
+PASS 2
+PASS 3
+PASS 4
+PASS 5
+PASS 6
+PASS 7
+PASS 8
+PASS 9
+PASS 10
+PASS 11
+PASS 12
+PASS 13
+PASS 14
+PASS 15
+PASS 16
+PASS 17
+PASS 18
+PASS 19
+PASS 20
+PASS 21
+PASS 22
+PASS 23
+PASS 24
+PASS 25
+PASS 26
+PASS 27
+PASS 28
+PASS 29
+PASS 30
+PASS 31

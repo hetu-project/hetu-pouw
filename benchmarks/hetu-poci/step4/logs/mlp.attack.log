@@ -1,0 +1,13 @@
+RESULT mlp | 诚实对照 | 期望 accept | 通过 16/16 | 符合 true | 21.9s 0
+RESULT mlp | 整段随机编造(不跑模型) | 期望 reject | 通过 0/16 | 符合 true | 4.3s 16
+RESULT mlp | 旧攻击:编造后只算对各1个通道 | 期望 reject | 通过 0/16 | 符合 true | 4.6s 16
+RESULT mlp | 跳过Gate/Up(真实值错位) | 期望 reject | 通过 0/16 | 符合 true | 3.7s 16
+RESULT mlp | 跳过Down(真实值错位) | 期望 reject | 通过 0/16 | 符合 true | 4.2s 16
+RESULT mlp | 复用相邻token的MLP结果 | 期望 reject | 通过 0/16 | 符合 true | 4.0s 16
+RESULT mlp | 残差输出改1个元素 | 期望 reject | 通过 2/16 | 符合 false | 6.7s 14
+RESULT mlp | 激活行改1个码 | 期望 reject | 通过 0/16 | 符合 true | 4.2s 16
+RESULT mlp | 放大激活尺度2% | 期望 reject | 通过 0/16 | 符合 true | 4.5s 16
+RESULT mlp | 提交后换数据(根不变) | 期望 reject | 通过 0/16 | 符合 true | 11.5s 16
+RESULT mlp | 换用别的权重行 | 期望 reject | 通过 0/16 | 符合 true | 3.6s 16
+RESULT mlp | 偷工10%的Gate/Up通道 | 期望 rate | 通过 11/16 | 符合 true | 16.8s 5
+RESULT mlp | 偷工30%的Gate/Up通道 | 期望 rate | 通过 6/16 | 符合 true | 16.6s 10

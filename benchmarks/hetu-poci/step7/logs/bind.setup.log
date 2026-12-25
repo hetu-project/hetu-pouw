@@ -1,0 +1,3 @@
+bind compile 2319480 constraints 3149375 internal 15.99332171s
+bind setup 2m17.369889436s vk b8d26489f74a56e1b702a86d779e8710e31f51adfa435f39665c3e6da447fd9e
+bind setup_with_io 2m19.400746257s

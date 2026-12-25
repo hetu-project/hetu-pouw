@@ -1,0 +1,9 @@
+RESULT att | 诚实对照 | 期望 accept | 通过 24/24 | 符合 true | 24.6s 
+RESULT att | 整段随机编造(不跑模型) | 期望 reject | 通过 0/24 | 符合 true | 5.4s constraint #818098 is not satisfied: 66874810693832351528169548428262062860059570251566171
+RESULT att | 跳过Q/K/V(真实值错位) | 期望 reject | 通过 0/24 | 符合 true | 5.3s constraint #818098 is not satisfied: 66874810693832351873531353404239461324576761096989719
+RESULT att | 跳过O(真实值错位) | 期望 reject | 通过 0/24 | 符合 true | 6.0s constraint #826311 is not satisfied: 66874810693832061952206657218203686453827587291389902
+RESULT att | 上一层输出换成别的token(重新提交) | 期望 reject | 通过 0/24 | 符合 true | 5.8s constraint #830326 is not satisfied: 4711261124375751130389711784247297 ⋅ 1 != 21888242871
+RESULT att | 提交后换数据(根不变) | 期望 reject | 通过 0/24 | 符合 true | 12.7s constraint #58638 is not satisfied: 786358965503814057226000544967593299850024376609764096
+RESULT att | 换用别的权重行 | 期望 reject | 通过 0/24 | 符合 true | 4.8s constraint #826310 is not satisfied: 66874810693831970325058957801414026736420026077468714
+RESULT att | 残差输出改1个元素 | 期望 reject | 通过 0/24 | 符合 true | 4.9s constraint #827455 is not satisfied: 4711261127617108900005417385459713 ⋅ 1 != 21888242871
+RESULT att | 已知缺口:编造注意力输出y,其余照算 | 期望 gap | 通过 24/24 | 符合 true | 25.5s 

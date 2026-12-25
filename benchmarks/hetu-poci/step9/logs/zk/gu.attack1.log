@@ -1,0 +1,6 @@
+RESULT gu | 诚实:不挖矿时精确计算的结果 | 期望 accept | 通过 24/24 | 符合 true | 13.1s 
+RESULT gu | 整行填零 | 期望 rate | 通过 0/24 | 符合 true | 0.9s constraint #2529533 is not satisfied: 2560803139 ⋅ 1 != 2188824287183927522224640574525727
+RESULT gu | 峰值及其来源一起夸大 | 期望 reject | 通过 0/24 | 符合 true | 1.9s constraint #491150 is not satisfied: 1 ⋅ 1197577633153880265744263027764996941998425565034
+RESULT gu | 篡改权重行登记的系数 | 期望 reject | 通过 0/24 | 符合 true | 1.1s constraint #2529533 is not satisfied: 4006497126 ⋅ 1 != 2188824287183927522224640574525727
+RESULT gu | 偷工30%的通道 | 期望 rate | 通过 0/24 | 符合 true | 1.2s constraint #2529533 is not satisfied: 1380037594 ⋅ 1 != 2188824287183927522224640574525727
+RESULT gu | 谎报归一化尺度2% | 期望 reject | 通过 0/24 | 符合 true | 1.4s constraint #2529396 is not satisfied: 4758375711388360704 ⋅ 1 != 2188824287183927522224640

@@ -1,0 +1,5 @@
+RESULT out | 输出随机词 | 期望 reject | 通过 0/24 | 符合 true | 2.6s constraint #2316489 is not satisfied: 1 ⋅ 33105 != -32432
+RESULT out | 打分编造,只算对输出词 | 期望 reject | 通过 0/24 | 符合 true | 2.0s constraint #2424209 is not satisfied: 739344303142144375373330021559620136493100564481 ⋅ 1
+RESULT out | 真正最高分写成无效数值 | 期望 reject | 通过 0/24 | 符合 true | 1.9s constraint #2297000 is not satisfied: 1 ⋅ 49570 != 218882428718392752222464057452572750885
+RESULT out | 换用别的输出头行 | 期望 reject | 通过 0/24 | 符合 true | 1.8s constraint #2424212 is not satisfied: 739344303140849566448507592476895251429316362241 ⋅ 1
+RESULT out | 偷工:编造30%的打分 | 期望 rate | 通过 1/24 | 符合 true | 4.9s constraint #2424209 is not satisfied: 739344303133875124024782574668545188534631268353 ⋅ 1

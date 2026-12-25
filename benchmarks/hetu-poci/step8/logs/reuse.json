@@ -1,0 +1,71 @@
+{
+ "cells": 126720,
+ "pass_mean": 0.40625591856060606,
+ "undetectable_saving": 7.891414141414141e-06,
+ "audits8_stake5": {
+  "saved": 0.0,
+  "caught": 0.0
+ },
+ "audits8_stake15": {
+  "saved": 0.0,
+  "caught": 0.0
+ },
+ "audits8_stake50": {
+  "saved": 0.0,
+  "caught": 0.0
+ },
+ "audits16_stake5": {
+  "saved": 0.0,
+  "caught": 0.0
+ },
+ "audits16_stake15": {
+  "saved": 0.0,
+  "caught": 0.0
+ },
+ "audits16_stake50": {
+  "saved": 0.0,
+  "caught": 0.0
+ },
+ "audits32_stake5": {
+  "saved": 0.0,
+  "caught": 0.0
+ },
+ "audits32_stake15": {
+  "saved": 0.0,
+  "caught": 0.0
+ },
+ "audits32_stake50": {
+  "saved": 0.0,
+  "caught": 0.0
+ },
+ "copy_first_1_layers": {
+  "saved": 0.03125,
+  "caught8": 0.1595,
+  "caught16": 0.2936
+ },
+ "copy_first_2_layers": {
+  "saved": 0.0625,
+  "caught8": 0.2824,
+  "caught16": 0.4851
+ },
+ "copy_first_4_layers": {
+  "saved": 0.125,
+  "caught8": 0.4962,
+  "caught16": 0.7462
+ },
+ "copy_first_8_layers": {
+  "saved": 0.25,
+  "caught8": 0.7237,
+  "caught16": 0.9236
+ },
+ "copy_first_16_layers": {
+  "saved": 0.5,
+  "caught8": 0.8939,
+  "caught16": 0.9887
+ },
+ "copy_first_32_layers": {
+  "saved": 1.0,
+  "caught8": 0.9993,
+  "caught16": 1.0
+ }
+}

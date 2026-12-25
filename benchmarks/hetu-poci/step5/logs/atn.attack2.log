@@ -1,0 +1,6 @@
+RESULT atn | 编造注意力输出y,其余照算(原缺口) | 期望 reject | 通过 0/24 | 符合 true | 3.8s constraint #2564310 is not satisfied: 393721005150537041590200238400142835713 ⋅ 1 != 21888
+RESULT atn | 不算权重,直接平均 | 期望 reject | 通过 0/24 | 符合 true | 2.6s constraint #2561512 is not satisfied: 393721005153152259974382697019328167937 ⋅ 1 != 21888
+RESULT atn | 编造历史K/V,y不变 | 期望 reject | 通过 0/24 | 符合 true | 2.3s constraint #2563205 is not satisfied: 393721005141422357286318729828166008833 ⋅ 1 != 21888
+RESULT atn | 遮罩:用未来token顶替 | 期望 reject | 通过 0/24 | 符合 true | 1.3s constraint #2019951 is not satisfied: 1 ⋅ 1 != 0
+RESULT atn | 拿别的KV组来证 | 期望 reject | 通过 0/24 | 符合 true | 1.5s constraint #2563181 is not satisfied: 279774666258644993 ⋅ 1 != 21888242871839275222246405
+RESULT atn | 偷工:32个头里编造10% | 期望 rate | 通过 17/24 | 符合 true | 4.5s constraint #2562532 is not satisfied: 393721005152793727144965411563867471873 ⋅ 1 != 21888

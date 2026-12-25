@@ -1,0 +1,7 @@
+RESULT mlp | 诚实对照 | 期望 accept | 通过 24/24 | 符合 true | 8.6s 
+RESULT mlp | 旧攻击:编造后只算对各1个通道 | 期望 reject | 通过 0/24 | 符合 true | 1.5s constraint #1248677 is not satisfied: 6687481069383235193884687867007787000288063766924348
+RESULT mlp | 跳过Down(真实值错位) | 期望 reject | 通过 0/24 | 符合 true | 1.3s constraint #1277370 is not satisfied: 6687481069383199031351676766700812088630981203138908
+RESULT mlp | 残差输出改1个元素 | 期望 reject | 通过 0/24 | 符合 true | 1.1s constraint #1279784 is not satisfied: 4711261127617261928683570970230785 ⋅ 1 != 2188824287
+RESULT mlp | 激活行改1个码 | 期望 reject | 通过 0/24 | 符合 true | 1.2s constraint #1264009 is not satisfied: 4711261119897301361994107054981121 ⋅ 1 != 2188824287
+RESULT mlp | 提交后换数据(根不变) | 期望 reject | 通过 0/24 | 符合 true | 3.0s constraint #517504 is not satisfied: 10026075291579507249908040332931171481646853832037073
+RESULT mlp | 偷工10%的Gate/Up通道 | 期望 rate | 通过 15/24 | 符合 true | 4.6s constraint #1248690 is not satisfied: 6687481069383235191226632806929307071476177517061975

@@ -1,0 +1,7 @@
+RESULT att | 整段随机编造(不跑模型) | 期望 reject | 通过 0/24 | 符合 true | 1.1s constraint #976870 is not satisfied: 61013271051188747654408201842729961857388668103506427
+RESULT att | 跳过O(真实值错位) | 期望 reject | 通过 0/24 | 符合 true | 1.0s constraint #998011 is not satisfied: 66874810693832351851571968714951778403877219536673979
+RESULT att | 提交后换数据(根不变) | 期望 reject | 通过 0/24 | 符合 true | 2.9s constraint #59940 is not satisfied: 642330141652210876782748468098712235806685943040163124
+RESULT att | 残差输出改1个元素 | 期望 reject | 通过 0/24 | 符合 true | 1.0s constraint #998882 is not satisfied: 4711261127617050660299461160337409 ⋅ 1 != 21888242871
+RESULT att | q'编造 | 期望 reject | 通过 0/24 | 符合 true | 0.9s constraint #978320 is not satisfied: 61013271051190377388019023402064850625126761980155092
+RESULT att | KV叶子与本行不一致 | 期望 reject | 通过 0/24 | 符合 true | 4.0s constraint #349411 is not satisfied: 75664003128550479987790795470273199399226052586183329
+RESULT att | 对照:编造注意力输出y,其余照算(由C段抓) | 期望 gap | 通过 24/24 | 符合 true | 5.5s 
