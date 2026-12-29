@@ -1,0 +1,164 @@
+{
+ "proofs": {},
+ "blocks": [
+  {
+   "draws": 31,
+   "mine_ms": 308,
+   "check_ms": 12
+  },
+  {
+   "draws": 25,
+   "mine_ms": 297,
+   "check_ms": 11
+  },
+  {
+   "draws": 7,
+   "mine_ms": 279,
+   "check_ms": 11
+  },
+  {
+   "draws": 4,
+   "mine_ms": 265,
+   "check_ms": 11
+  },
+  {
+   "draws": 19,
+   "mine_ms": 188,
+   "check_ms": 11
+  },
+  {
+   "draws": 16,
+   "mine_ms": 170,
+   "check_ms": 11
+  },
+  {
+   "draws": 10,
+   "mine_ms": 163,
+   "check_ms": 11
+  },
+  {
+   "draws": 9,
+   "mine_ms": 159,
+   "check_ms": 10
+  },
+  {
+   "draws": 3,
+   "mine_ms": 144,
+   "check_ms": 10
+  },
+  {
+   "draws": 1,
+   "mine_ms": 141,
+   "check_ms": 10
+  },
+  {
+   "draws": 21,
+   "mine_ms": 179,
+   "check_ms": 11
+  }
+ ],
+ "bad_block_rejected": 33,
+ "infer_ms": [
+  1555.319364000752,
+  1458.2111350009654,
+  1921.5375620005943,
+  1446.809906999988,
+  1443.4089419992233,
+  1453.1802170004084
+ ],
+ "double_register": "拒绝: 这个高度已登记过",
+ "reused_proof": {
+  "tried": 16,
+  "accepted": 0
+ },
+ "double_claim": "拒绝: 已经领过奖",
+ "result": {
+  "诚实矿工 A": {
+   "state": "paid",
+   "audits_ok": 8,
+   "reward": 500.0,
+   "why": ""
+  },
+  "诚实矿工 B": {
+   "state": "paid",
+   "audits_ok": 8,
+   "reward": 500.0,
+   "why": ""
+  },
+  "Down 只算一半输入": {
+   "state": "slashed",
+   "audits_ok": 0,
+   "reward": 0,
+   "why": "第 2 次抽查 mlp 出不了证明"
+  },
+  "抄 A 的记录": {
+   "state": "slashed",
+   "audits_ok": 0,
+   "reward": 0,
+   "why": "in 证明不通过: pairing doesn't match"
+  },
+  "换掉回复内容": {
+   "state": "slashed",
+   "audits_ok": 0,
+   "reward": 0,
+   "why": "第 3 次抽查 in 出不了证明"
+  },
+  "抽中后不交证明": {
+   "state": "slashed",
+   "audits_ok": 0,
+   "reward": 0,
+   "why": "不交证明"
+  },
+  "承诺后换数据": {
+   "state": "slashed",
+   "audits_ok": 0,
+   "reward": 0,
+   "why": "in 证明不通过: pairing doesn't match"
+  }
+ },
+ "burn": 25,
+ "base_blocks": {
+  "A": 6,
+  "B": 5
+ },
+ "ms": {
+  "tree_ms": {
+   "median": 6218,
+   "max": 6486,
+   "n": 21
+  },
+  "prove_in": {
+   "median": 438,
+   "max": 718,
+   "n": 19
+  },
+  "prove_mlp": {
+   "median": 2821,
+   "max": 3619,
+   "n": 18
+  },
+  "prove_att": {
+   "median": 2240,
+   "max": 2800,
+   "n": 18
+  },
+  "prove_atn": {
+   "median": 2345,
+   "max": 3826,
+   "n": 18
+  },
+  "prove_out": {
+   "median": 4112,
+   "max": 5101,
+   "n": 18
+  },
+  "verify_us": {
+   "median": 3693,
+   "max": 6211,
+   "n": 101
+  }
+ },
+ "height": 111,
+ "seconds": 477.73622488975525,
+ "all_as_expected": true
+}

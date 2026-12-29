@@ -1,0 +1,5 @@
+index, driver_version, power.limit [W], clocks.max.sm [MHz], temperature.gpu
+0, 610.57.04, 700.00 W, 1980 MHz, 27
+1, 610.57.04, 700.00 W, 1980 MHz, 26
+2, 610.57.04, 700.00 W, 1980 MHz, 29
+3, 610.57.04, 700.00 W, 1980 MHz, 30
