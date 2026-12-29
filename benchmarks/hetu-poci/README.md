@@ -2,6 +2,8 @@
 
 2026-12-25，单张 NVIDIA H100 80GB，Llama 3.1 8B Instruct。这些数据支撑[白皮书 v2.0](../../docs/hetu-poci/whitepaper-core.md)。
 
+2026-12-29 的重测、Pearl 对照和重复攻击见 [r1229](r1229/README.md)。下面的开销数字对照的是未优化的推理，以 r1229 为准。
+
 ## 离线核对
 
 ```bash
