@@ -1,0 +1,137 @@
+{
+ "layer": 5,
+ "kind": "gu",
+ "cases": [
+  {
+   "case": "诚实",
+   "expect": "accept",
+   "passed": "20/20",
+   "why": {},
+   "ok": true
+  },
+  {
+   "case": "随机矩阵中奖, 冒充这份记录",
+   "expect": "reject",
+   "passed": "0/8",
+   "why": {
+    "中奖行和推理记录不一致": 8
+   },
+   "ok": true
+  },
+  {
+   "case": "记录的行打乱顺序后中奖",
+   "expect": "reject",
+   "passed": "0/8",
+   "why": {
+    "中奖行和推理记录不一致": 8
+   },
+   "ok": true
+  },
+  {
+   "case": "只有中奖附近是真的, 其余 95% 随机",
+   "expect": "reject",
+   "passed": "0/8",
+   "why": {
+    "随机行和推理记录不一致": 8
+   },
+   "ok": true
+  },
+  {
+   "case": "掺 50% 随机行",
+   "expect": "rate",
+   "passed": "0/40",
+   "why": {
+    "随机行和推理记录不一致": 40
+   },
+   "ok": true
+  },
+  {
+   "case": "冒充别的层",
+   "expect": "reject",
+   "passed": "0/2",
+   "why": {
+    "权重不是登记的那份": 2
+   },
+   "ok": true
+  },
+  {
+   "case": "另一层权重的中奖, 冒充本层",
+   "expect": "reject",
+   "passed": "0/2",
+   "why": {
+    "权重不是登记的那份": 2
+   },
+   "ok": true
+  },
+  {
+   "case": "虚报批次大小",
+   "expect": "reject",
+   "passed": "0/2",
+   "why": {
+    "抽奖矩阵的大小和登记的批次不符": 2
+   },
+   "ok": true
+  },
+  {
+   "case": "打开时换行号",
+   "expect": "reject",
+   "passed": "0/2",
+   "why": {
+    "缺少第 132 行": 2
+   },
+   "ok": true
+  },
+  {
+   "case": "改动记录行 1 位",
+   "expect": "reject",
+   "passed": "0/2",
+   "why": {
+    "记录行无效: row 1 does not match": 2
+   },
+   "ok": true
+  },
+  {
+   "case": "改动抽奖矩阵叶子 1 位",
+   "expect": "reject",
+   "passed": "0/2",
+   "why": {
+    "码不属于凭证: leaf not in the ticket": 2
+   },
+   "ok": true
+  },
+  {
+   "case": "调换叶子",
+   "expect": "reject",
+   "passed": "0/2",
+   "why": {
+    "没有按随机数打开": 2
+   },
+   "ok": true
+  },
+  {
+   "case": "缺行",
+   "expect": "reject",
+   "passed": "0/2",
+   "why": {
+    "缺少第 300 行": 1,
+    "缺少第 993 行": 1
+   },
+   "ok": true
+  },
+  {
+   "case": "换一份记录根",
+   "expect": "reject",
+   "passed": "0/2",
+   "why": {
+    "记录行无效: not in the committed record": 2
+   },
+   "ok": true
+  }
+ ],
+ "tree_s": 7.5,
+ "open_s": 0.244,
+ "check_s": 0.05,
+ "first_check_s": 0.253,
+ "weights_load_s": 1.2,
+ "all_ok": true
+}

@@ -1,0 +1,194 @@
+{
+ "layer": 15,
+ "kind": "dn",
+ "cases": [
+  {
+   "case": "换出块人",
+   "expect": "reject",
+   "got": "reject",
+   "why": "VRF 证明无效",
+   "ok": true,
+   "s": 0.009
+  },
+  {
+   "case": "换名额组号",
+   "expect": "reject",
+   "got": "reject",
+   "why": "区块头不对",
+   "ok": true,
+   "s": 0.01
+  },
+  {
+   "case": "虚报层号",
+   "expect": "reject",
+   "got": "reject",
+   "why": "权重不是登记的那份",
+   "ok": true,
+   "s": 0.354
+  },
+  {
+   "case": "降低难度",
+   "expect": "reject",
+   "got": "reject",
+   "why": "区块头不对",
+   "ok": true,
+   "s": 0.005
+  },
+  {
+   "case": "VRF 改 1 位",
+   "expect": "reject",
+   "got": "reject",
+   "why": "VRF 证明无效",
+   "ok": true,
+   "s": 0.005
+  },
+  {
+   "case": "凭证乱码",
+   "expect": "reject",
+   "got": "reject",
+   "why": "凭证格式不对",
+   "ok": true,
+   "s": 0.005
+  },
+  {
+   "case": "凭证改 1 字节",
+   "expect": "reject",
+   "got": "reject",
+   "why": "中奖凭证无效",
+   "ok": true,
+   "s": 0.012
+  },
+  {
+   "case": "诚实出块",
+   "expect": "accept",
+   "got": "accept",
+   "why": "",
+   "ok": true,
+   "s": 0.324
+  },
+  {
+   "case": "同一凭证再出一块",
+   "expect": "reject",
+   "got": "reject",
+   "why": "VRF 证明无效",
+   "ok": true,
+   "s": 0.005
+  },
+  {
+   "case": "同一组推理第二次中奖",
+   "expect": "reject",
+   "got": "reject",
+   "why": "这组推理已经中过奖",
+   "ok": true,
+   "s": 0.009
+  },
+  {
+   "case": "随机矩阵出块 (出块时查不出, 奖励锁定)",
+   "expect": "accept",
+   "got": "accept",
+   "why": "",
+   "ok": true,
+   "s": 0.561
+  },
+  {
+   "case": "出块后不登记 (先接受, 奖励锁定)",
+   "expect": "accept",
+   "got": "accept",
+   "why": "",
+   "ok": true,
+   "s": 0.31
+  },
+  {
+   "case": "承诺时漏掉中奖的推理",
+   "expect": "reject",
+   "got": "reject",
+   "why": "承诺的推理不对",
+   "ok": true,
+   "s": 0.005
+  },
+  {
+   "case": "绑定少交一行证明",
+   "expect": "reject",
+   "got": "reject",
+   "why": "证明数量不对",
+   "ok": true,
+   "s": 0.151
+  },
+  {
+   "case": "绑定证明换位置",
+   "expect": "reject",
+   "got": "reject",
+   "why": "中奖行 0 的 gu 证明不通过",
+   "ok": true,
+   "s": 0.156
+  },
+  {
+   "case": "绑定缺一个电路",
+   "expect": "reject",
+   "got": "reject",
+   "why": "中奖行 0 的 att 证明不通过",
+   "ok": true,
+   "s": 0.152
+  },
+  {
+   "case": "没绑定就想结算",
+   "expect": "reject",
+   "got": "reject",
+   "why": "还没到期",
+   "ok": true,
+   "s": 0.0
+  },
+  {
+   "case": "诚实绑定",
+   "expect": "accept",
+   "got": "accept",
+   "why": "",
+   "ok": true,
+   "s": 0.214
+  },
+  {
+   "case": "重复绑定",
+   "expect": "reject",
+   "got": "reject",
+   "why": "不是这份登记的中奖",
+   "ok": true,
+   "s": 0.0
+  },
+  {
+   "case": "随机矩阵的中奖去绑定真推理",
+   "expect": "reject",
+   "got": "reject",
+   "why": "中奖行和推理记录不一致",
+   "ok": true,
+   "s": 0.334
+  },
+  {
+   "case": "拿 A 的中奖去别人名下绑定",
+   "expect": "reject",
+   "got": "reject",
+   "why": "不是这份登记的中奖",
+   "ok": true,
+   "s": 0.0
+  },
+  {
+   "case": "过期才绑定",
+   "expect": "reject",
+   "got": "reject",
+   "why": "超时",
+   "ok": true,
+   "s": 0.0
+  }
+ ],
+ "bind_prove_s": 65.1,
+ "proofs": 15,
+ "proof_bytes": 2940,
+ "wins": {
+  "A": "paid",
+  "ghost": "void",
+  "late": "void",
+  "noreg": "void"
+ },
+ "stake_noreg": 0,
+ "burn": 15,
+ "all_ok": true
+}

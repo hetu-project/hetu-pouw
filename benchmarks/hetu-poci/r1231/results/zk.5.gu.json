@@ -1,0 +1,49 @@
+{
+ "layer": 5,
+ "kind": "gu",
+ "cases": [
+  {
+   "case": "诚实",
+   "expect": "accept",
+   "passed": "1/1",
+   "why": {},
+   "ok": true
+  }
+ ],
+ "tree_s": 44.6,
+ "first_check_s": null,
+ "weights_load_s": 1.2,
+ "zk": [
+  {
+   "circuit": "gu",
+   "at": [
+    5,
+    1020
+   ],
+   "ok": true,
+   "other_position_rejected": true,
+   "cpu_prove_s": 4.0
+  },
+  {
+   "circuit": "att",
+   "at": [
+    5,
+    1020
+   ],
+   "ok": true,
+   "other_position_rejected": true,
+   "cpu_prove_s": 2.6
+  },
+  {
+   "circuit": "atn",
+   "at": [
+    5,
+    1020
+   ],
+   "ok": true,
+   "other_position_rejected": true,
+   "cpu_prove_s": 11.5
+  }
+ ],
+ "all_ok": true
+}

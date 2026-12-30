@@ -50,4 +50,12 @@ ck('旧记录换前缀单次通过率 %',round(100*J('step8/logs/reuse.json')['p
 r=[l for l in T('step9/logs/rules.log').split('\n') if '领到奖' in l];ck('规则原型情形',(len(r),all(l.startswith('符合') for l in r)),(12,True))
 e=J('step10/logs/e2e.json');q=e['result'];ck('全流程付款',sorted(x for x in q if q[x]['state']=='paid'),['诚实矿工 A','诚实矿工 B']);ck('全流程罚没',sum(x['state']=='slashed' for x in q.values()),5)
 ck('伪造出块拒绝',e['bad_block_rejected'],33);ck('复用证明',(e['reused_proof']['tried'],e['reused_proof']['accepted']),(16,0));ck('全部符合预期',e['all_as_expected'],True)
+# FP8 中奖凭证 (r1231)
+import ast
+q='r1231/results/';w=[ast.literal_eval(l) for l in T(q+'stat.txt').split('\n') if l]
+ck('FP8 抽奖/中奖',(sum(x['draws'] for x in w),sum(x['hits'] for x in w)),(96000,37432));ck('FP8 命中率/公式',round(sum(x['hits'] for x in w)/sum(x['expected'] for x in w),3),.991);ck('官方验证器通过',(sum(x['official_ok'] for x in w),sum(x['official_checked'] for x in w)),(240,240))
+b=[c for f in('5.gu','31.gu','15.dn') for c in J(q+'bind.%s.json'%f)['cases']];ps=lambda f:[sum(int(c['passed'].split('/')[i]) for c in b if f(c)) for i in(0,1)]
+ck('FP8 绑定诚实',ps(lambda c:c['case']=='诚实'),[60,60]);ck('FP8 绑定伪造',ps(lambda c:c['case']!='诚实'),[0,246])
+r=[c for f in('5.gu','15.dn') for c in J(q+'rule.%s.json'%f)['cases']];ck('FP8 出块规则',(sum(c['got']==c['expect'] for c in r),len(r)),(44,44))
+z=[x for f in('gu','dn') for x in J(q+'zk2.forge.%s.json'%f)['zk'] if x['circuit']=='att'];ck('记录和矩阵一起造假, 注意力证明失败',(sum(not x['ok'] for x in z),len(z)),(10,10))
 print(f'{n-bad}/{n} 项一致');raise SystemExit(bad>0)

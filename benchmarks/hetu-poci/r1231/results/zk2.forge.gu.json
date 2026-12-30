@@ -1,0 +1,114 @@
+{
+ "layer": 5,
+ "kind": "gu",
+ "cases": [
+  {
+   "case": "记录和矩阵一起造假: 行比对",
+   "expect": "accept",
+   "passed": "1/1",
+   "why": {},
+   "ok": true
+  }
+ ],
+ "tree_s": 34.0,
+ "first_check_s": null,
+ "weights_load_s": 1.2,
+ "zk": [
+  {
+   "circuit": "att",
+   "at": [
+    5,
+    116
+   ],
+   "ok": false,
+   "why": "constraint #1005980 is not satisfied: 4711261127614653031959516818702337 ⋅ 1 !"
+  },
+  {
+   "circuit": "atn",
+   "at": [
+    5,
+    116
+   ],
+   "ok": true,
+   "other_position_rejected": true,
+   "cpu_prove_s": 11.9
+  },
+  {
+   "circuit": "att",
+   "at": [
+    5,
+    117
+   ],
+   "ok": false,
+   "why": "constraint #1009201 is not satisfied: 4711261123221478116363839198986241 ⋅ 1 !"
+  },
+  {
+   "circuit": "atn",
+   "at": [
+    5,
+    117
+   ],
+   "ok": true,
+   "other_position_rejected": true,
+   "cpu_prove_s": 10.4
+  },
+  {
+   "circuit": "att",
+   "at": [
+    5,
+    118
+   ],
+   "ok": false,
+   "why": "constraint #1009201 is not satisfied: 4711261127435955968412656204775425 ⋅ 1 !"
+  },
+  {
+   "circuit": "atn",
+   "at": [
+    5,
+    118
+   ],
+   "ok": true,
+   "other_position_rejected": true,
+   "cpu_prove_s": 7.2
+  },
+  {
+   "circuit": "att",
+   "at": [
+    5,
+    119
+   ],
+   "ok": false,
+   "why": "constraint #1009201 is not satisfied: 4711261125151330166899714564292609 ⋅ 1 !"
+  },
+  {
+   "circuit": "atn",
+   "at": [
+    5,
+    119
+   ],
+   "ok": true,
+   "other_position_rejected": true,
+   "cpu_prove_s": 7.6
+  },
+  {
+   "circuit": "att",
+   "at": [
+    5,
+    728
+   ],
+   "ok": false,
+   "why": "constraint #1009201 is not satisfied: 4711261125237558651572712751759361 ⋅ 1 !"
+  },
+  {
+   "circuit": "atn",
+   "at": [
+    5,
+    728
+   ],
+   "ok": true,
+   "other_position_rejected": true,
+   "cpu_prove_s": 8.5
+  }
+ ],
+ "all_ok": true
+}
