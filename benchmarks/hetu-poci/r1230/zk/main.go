@@ -125,6 +125,8 @@ func main() {
 		checkAll(os.Args[2:])
 	case "trees":
 		compareTrees(os.Args[2:])
+	case "solvers":
+		compareSolvers(os.Args[2], os.Args[3])
 	case "finger":
 		fingerprints()
 	case "same":

@@ -1,0 +1,97 @@
+[
+ {
+  "open_s": 5.6,
+  "prove_s": 8.77,
+  "gpu_part_s": 8.03,
+  "each_ms": {
+   "in": 876,
+   "gu": 5927,
+   "att": 3165,
+   "out": 8774
+  },
+  "ok": {
+   "in": true,
+   "gu": true,
+   "att": true,
+   "out": true
+  },
+  "forged": 12,
+  "forged_accepted": 0
+ },
+ {
+  "open_s": 5.23,
+  "prove_s": 9.62,
+  "gpu_part_s": 8.98,
+  "each_ms": {
+   "in": 619,
+   "gu": 6311,
+   "att": 3071,
+   "out": 9615
+  },
+  "ok": {
+   "in": true,
+   "gu": true,
+   "att": true,
+   "out": true
+  },
+  "forged": 12,
+  "forged_accepted": 0
+ },
+ {
+  "open_s": 5.36,
+  "prove_s": 8.31,
+  "gpu_part_s": 7.78,
+  "each_ms": {
+   "in": 636,
+   "gu": 5215,
+   "att": 2606,
+   "out": 8305
+  },
+  "ok": {
+   "in": true,
+   "gu": true,
+   "att": true,
+   "out": true
+  },
+  "forged": 12,
+  "forged_accepted": 0
+ },
+ {
+  "open_s": 5.28,
+  "prove_s": 8.29,
+  "gpu_part_s": 7.71,
+  "each_ms": {
+   "in": 592,
+   "gu": 3618,
+   "att": 5302,
+   "out": 8289
+  },
+  "ok": {
+   "in": true,
+   "gu": true,
+   "att": true,
+   "out": true
+  },
+  "forged": 12,
+  "forged_accepted": 0
+ },
+ {
+  "open_s": 5.34,
+  "prove_s": 8.26,
+  "gpu_part_s": 7.6,
+  "each_ms": {
+   "in": 562,
+   "gu": 5370,
+   "att": 2702,
+   "out": 8264
+  },
+  "ok": {
+   "in": true,
+   "gu": true,
+   "att": true,
+   "out": true
+  },
+  "forged": 12,
+  "forged_accepted": 0
+ }
+]

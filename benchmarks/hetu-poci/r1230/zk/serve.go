@@ -68,6 +68,7 @@ func serveAll(names []string) {
 		go func() {
 			defer wg.Done()
 			cs, pk := getKey(n)
+			prepare(cs)
 			mu.Lock()
 			pr[n] = prover{makeProver(cs, pk), nil}
 			mu.Unlock()
@@ -85,16 +86,41 @@ func serveAll(names []string) {
 			s := readSeq()
 			return rep{"trace": b32(tt[TD][0]), "order": b32(s.order()), "resp": b32(s.resp())}
 		}
-		w, e := frontend.NewWitness(witnessFor(j.Circuit, draw(j.Draw), mt, tt), field)
-		must(e)
-		p, e := pr[j.Circuit].f(w)
-		if e != nil {
-			return rep{"err": short(e)}
+		one := func(n string) (r rep) {
+			defer func() {
+				if e := recover(); e != nil {
+					r = rep{"err": fmt.Sprint(e)}
+				}
+			}()
+			t0 := time.Now()
+			w, e := frontend.NewWitness(witnessFor(n, draw(j.Draw), mt, tt), field)
+			must(e)
+			p, e := pr[n].f(w)
+			if e != nil {
+				return rep{"err": short(e)}
+			}
+			var b bytes.Buffer
+			_, e = p.WriteTo(&b)
+			must(e)
+			return rep{"proof": hex.EncodeToString(b.Bytes()), "ms": time.Since(t0).Milliseconds()}
 		}
-		var b bytes.Buffer
-		_, e = p.WriteTo(&b)
-		must(e)
-		return rep{"proof": hex.EncodeToString(b.Bytes())}
+		if j.Op == "proveall" { // 全部电路同时求解, 显卡部分在证明器里排队
+			out, wg := make([]rep, len(names)), sync.WaitGroup{}
+			for i, n := range names {
+				wg.Add(1)
+				go func() { defer wg.Done(); out[i] = one(n) }()
+			}
+			wg.Wait()
+			all := rep{}
+			for i, n := range names {
+				if e, ok := out[i]["err"]; ok {
+					return rep{"err": n + ": " + fmt.Sprint(e)}
+				}
+				all[n] = out[i]
+			}
+			return rep{"proofs": all}
+		}
+		return one(j.Circuit)
 	})
 }
 

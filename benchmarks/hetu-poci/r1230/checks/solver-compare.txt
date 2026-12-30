@@ -1,0 +1,98 @@
+== in
+in plan_s 0.614415667 steps 24 levels 31585
+in mode new solve_s 0.102101547 err false
+in mode old solve_s 0.747929328 err false
+in wires 383666 same true
+in mode new solve_s 0.041383636 err true
+in mode old solve_s 0.46436882 err true
+in tampered 4957 rejected new true old true
+in mode new solve_s 0.002124555 err true
+in mode old solve_s 0.002487652 err true
+in tampered 2479 rejected new true old true
+in mode new solve_s 0.07396323 err false
+in mode old solve_s 0.45020036 err false
+in wires 383666 same true
+== gu
+gu plan_s 0.718107935 steps 15 levels 160609
+gu mode new solve_s 0.781929012 err false
+gu mode old solve_s 3.62146774 err false
+gu wires 3339472 same true
+gu mode new solve_s 0.458353217 err true
+gu mode old solve_s 3.040989406 err true
+gu tampered 168799 rejected new true old true
+gu mode new solve_s 0.209441373 err true
+gu mode old solve_s 0.169468482 err true
+gu tampered 84400 rejected new true old true
+gu mode new solve_s 0.529335215 err false
+gu mode old solve_s 3.282602539 err false
+gu wires 3339472 same true
+== dn
+dn plan_s 1.466212639 steps 19 levels 168020
+dn mode new solve_s 1.5966583939999999 err false
+dn mode old solve_s 10.351384357 err false
+dn wires 9385256 same true
+dn mode new solve_s 1.219385631 err true
+dn mode old solve_s 7.402530458 err true
+dn tampered 500552 rejected new true old true
+dn mode new solve_s 0.213141183 err true
+dn mode old solve_s 0.126575899 err true
+dn tampered 250276 rejected new true old true
+dn mode new solve_s 1.092334813 err false
+dn mode old solve_s 8.877230827 err false
+dn wires 9385256 same true
+== att
+att plan_s 0.214880508 steps 20 levels 52926
+att mode new solve_s 0.590959312 err false
+att mode old solve_s 1.198693356 err false
+att wires 2219039 same true
+att mode new solve_s 0.436862611 err true
+att mode old solve_s 1.237767198 err true
+att tampered 81552 rejected new true old true
+att mode new solve_s 0.020485126 err true
+att mode old solve_s 0.036993783 err true
+att tampered 40776 rejected new true old true
+att mode new solve_s 0.437341833 err false
+att mode old solve_s 1.229138214 err false
+att wires 2219039 same true
+== atn
+atn plan_s 5.760840853 steps 34 levels 46033
+atn mode new solve_s 2.172643421 err false
+atn mode old solve_s 2.220986481 err false
+atn wires 12378533 same true
+atn mode new solve_s 0.045561166 err true
+atn mode old solve_s 0.039461656 err true
+atn tampered 551476 rejected new true old true
+atn mode new solve_s 0.053088886 err true
+atn mode old solve_s 0.585508876 err true
+atn tampered 275738 rejected new true old true
+atn mode new solve_s 1.707740728 err false
+atn mode old solve_s 2.251107048 err false
+atn wires 12378533 same true
+== out
+out plan_s 0.595059674 steps 16 levels 1443300
+out mode new solve_s 2.352774404 err false
+out mode old solve_s 2.9217900009999997 err false
+out wires 4067661 same true
+out mode new solve_s 0.022515652 err true
+out mode old solve_s 0.091421643 err true
+out tampered 175636 rejected new true old true
+out mode new solve_s 0.101849928 err true
+out mode old solve_s 0.166433209 err true
+out tampered 87818 rejected new true old true
+out mode new solve_s 1.9457857280000002 err false
+out mode old solve_s 2.93526848 err false
+out wires 4067661 same true
+== mlp
+mlp plan_s 0.276083529 steps 29 levels 160609
+mlp mode new solve_s 1.064103126 err false
+mlp mode old solve_s 1.252177453 err false
+mlp wires 3191840 same true
+mlp mode new solve_s 0.795433505 err true
+mlp mode old solve_s 1.591539811 err true
+mlp tampered 125238 rejected new true old true
+mlp mode new solve_s 0.148335202 err true
+mlp mode old solve_s 0.116968641 err true
+mlp tampered 62619 rejected new true old true
+mlp mode new solve_s 0.704951171 err false
+mlp mode old solve_s 1.819391003 err false
+mlp wires 3191840 same true

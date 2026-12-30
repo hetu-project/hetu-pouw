@@ -1,0 +1,353 @@
+package cs
+
+// 求解调度 (Hetu 补丁)。原版逐层执行: 几十条互不相关的长哈希链会产生几十万个很窄的层, 实际等于单线程。
+// 这里把连续的若干层合成一段, 段内按依赖关系分成互不相关的组, 每组由一个线程顺序做完, 组间并行。
+// 只改变执行顺序, 每条约束仍由原来的 processInstruction 计算并检查。HETU_SOLVER=old 可切回原版。
+
+import (
+	"errors"
+	"os"
+	"runtime"
+	"slices"
+	"sync"
+
+	"github.com/consensys/gnark/constraint"
+)
+
+type planStep [][]uint32 // 每个元素由一个线程顺序执行
+
+type planner struct {
+	s      *system
+	p      int      // 线程数
+	order  []uint32 // 按层排列的指令
+	pos    []uint32 // 指令在 order 中的位置
+	prod   []uint32 // 内部变量由哪个位置的指令算出
+	first  uint32   // 第一个内部变量
+	tab    []uint32 // 查表指令: 表内容最晚由哪个位置算出 (+1), 0 = 没有
+	starts []uint32 // 每层在 order 中的起点, 末尾附总数
+	parent []uint32
+}
+
+var plans sync.Map // *system -> *planOnce
+
+type planOnce struct {
+	once  sync.Once
+	steps []planStep
+}
+
+func (s *solver) plan() []planStep {
+	if os.Getenv("HETU_SOLVER") == "old" || s.Type != constraint.SystemR1CS {
+		return nil
+	}
+	v, _ := plans.LoadOrStore(s.system, new(planOnce))
+	o := v.(*planOnce)
+	o.once.Do(func() { o.steps = makePlan(s.system) })
+	return o.steps
+}
+
+// Prepare 提前做好调度表 (载入密钥时调用, 避免计入第一次出证)
+func Prepare(s *R1CS) int {
+	v, _ := plans.LoadOrStore(s, new(planOnce))
+	o := v.(*planOnce)
+	o.once.Do(func() { o.steps = makePlan(s) })
+	return len(o.steps)
+}
+
+const none = ^uint32(0)
+
+// deps 对指令引用的每个变量调用 f
+func (q *planner) deps(i uint32, f func(w uint32)) bool {
+	pi := q.s.Instructions[i]
+	c := q.s.CallData[pi.StartCallData:]
+	switch q.s.Blueprints[pi.BlueprintID].(type) {
+	case *constraint.BlueprintGenericR1C:
+		n := int(c[1] + c[2] + c[3])
+		for k := 0; k < n; k++ {
+			f(c[4+2*k+1])
+		}
+	case *constraint.BlueprintGenericHint, *constraint.BlueprintLookupHint[constraint.U64]:
+		n, j := int(c[2]), 3
+		for ; n > 0; n-- {
+			m := int(c[j])
+			j++
+			for ; m > 0; m-- {
+				f(c[j+1])
+				j += 2
+			}
+		}
+	case *constraint.BlueprintBatchInverse[constraint.U64]:
+		n, j := int(c[1]), 2
+		for ; n > 0; n-- {
+			m := int(c[j])
+			j++
+			for ; m > 0; m-- {
+				f(c[j+1])
+				j += 2
+			}
+		}
+	default:
+		return false
+	}
+	return true
+}
+
+func makePlan(s *system) []planStep {
+	n := len(s.Instructions)
+	q := &planner{s: s, p: runtime.GOMAXPROCS(0), order: make([]uint32, 0, n), pos: make([]uint32, n), first: uint32(len(s.Public) + len(s.Secret)), tab: make([]uint32, n), parent: make([]uint32, n)}
+	for _, l := range s.Levels {
+		q.starts = append(q.starts, uint32(len(q.order)))
+		for _, i := range l {
+			q.pos[i] = uint32(len(q.order))
+			q.order = append(q.order, i)
+		}
+	}
+	q.starts = append(q.starts, uint32(len(q.order)))
+	if len(q.order) != n || q.p < 2 {
+		return nil
+	}
+	q.prod = make([]uint32, s.NbInternalVariables)
+	for i := range q.prod {
+		q.prod[i] = none
+	}
+	type tabAt struct{ entry, off, last int }
+	tabs := map[constraint.BlueprintID]*tabAt{}
+	for i := range n { // 与编译时相同的顺序: R1C 里第一次出现的变量由它算出
+		pi := s.Instructions[i]
+		c := s.CallData[pi.StartCallData:]
+		at := q.pos[i]
+		set := func(w uint32) {
+			if w >= q.first && int(w-q.first) < len(q.prod) && q.prod[w-q.first] == none {
+				q.prod[w-q.first] = at
+			}
+		}
+		switch b := s.Blueprints[pi.BlueprintID].(type) {
+		case *constraint.BlueprintGenericR1C:
+			q.deps(uint32(i), set)
+		case *constraint.BlueprintGenericHint:
+			j := 3
+			for k := c[2]; k > 0; k-- {
+				j += 1 + 2*int(c[j])
+			}
+			for w := c[j]; w < c[j+1]; w++ {
+				set(w)
+			}
+		case *constraint.BlueprintBatchInverse[constraint.U64]:
+			for k := range c[1] {
+				set(pi.WireOffset + k)
+			}
+		case *constraint.BlueprintLookupHint[constraint.U64]:
+			t := tabs[pi.BlueprintID]
+			if t == nil {
+				t = new(tabAt)
+				tabs[pi.BlueprintID] = t
+			}
+			for ; t.entry < int(c[1]); t.entry++ {
+				m := int(b.EntriesCalldata[t.off])
+				t.off++
+				for ; m > 0; m-- {
+					if p := q.at(b.EntriesCalldata[t.off+1]); p != none {
+						t.last = max(t.last, int(p)+1)
+					}
+					t.off += 2
+				}
+			}
+			q.tab[i] = uint32(t.last)
+			for k := range c[2] {
+				set(pi.WireOffset + k)
+			}
+		default:
+			return nil // 不认识的指令: 整份电路用原版调度
+		}
+	}
+	// 切成大段: 很宽的层单独成段
+	wide := uint32(256 * q.p)
+	var parts [][2]int
+	for l := 0; l < len(s.Levels); {
+		e := l + 1
+		if q.starts[l+1]-q.starts[l] < wide {
+			for e < len(s.Levels) && q.starts[e+1]-q.starts[e] < wide && q.starts[e]-q.starts[l] < 1<<22 {
+				e++
+			}
+		}
+		parts = append(parts, [2]int{l, e})
+		l = e
+	}
+	out := make([][]planStep, len(parts))
+	var wg sync.WaitGroup
+	for i, x := range parts {
+		wg.Add(1)
+		go func() { defer wg.Done(); out[i], _ = q.split(x[0], x[1]) }()
+	}
+	wg.Wait()
+	return slices.Concat(out...)
+}
+func (q *planner) at(w uint32) uint32 {
+	if w < q.first || int(w-q.first) >= len(q.prod) {
+		return none
+	}
+	return q.prod[w-q.first]
+}
+func (q *planner) find(x uint32) uint32 {
+	for q.parent[x] != x {
+		q.parent[x] = q.parent[q.parent[x]]
+		x = q.parent[x]
+	}
+	return x
+}
+
+const syncCost = 60 // 一次全体等待约相当于几十条指令
+
+// split 返回第 [l,e) 层的执行方案和估计耗时 (以指令数计)
+func (q *planner) split(l, e int) ([]planStep, int) {
+	a, b := q.starts[l], q.starts[e]
+	n := int(b - a)
+	if e-l == 1 { // 同一层内互不相关
+		if n < 2*syncCost {
+			return []planStep{{q.order[a:b]}}, n
+		}
+		k := min(q.p, n/syncCost)
+		st := make(planStep, k)
+		for i := range st {
+			st[i] = q.order[a+uint32(i*n/k) : a+uint32((i+1)*n/k)]
+		}
+		return []planStep{st}, n/k + syncCost
+	}
+	serial := []planStep{{q.order[a:b]}}
+	if n < 4*syncCost {
+		return serial, n
+	}
+	step, cost := q.group(a, b)
+	floor := max(e-l, n/q.p) // 不可能比这更快
+	if step != nil && cost <= floor*13/10+syncCost {
+		return []planStep{step}, cost
+	}
+	m := (l + e) / 2
+	x, cx := q.split(l, m)
+	y, cy := q.split(m, e)
+	if step != nil && cost <= cx+cy {
+		return []planStep{step}, cost
+	}
+	if n <= cx+cy {
+		return serial, n
+	}
+	return append(x, y...), cx + cy
+}
+
+// group 把 [a,b) 按依赖分组并装进各线程; 表内容在段内才算出时返回 nil
+func (q *planner) group(a, b uint32) (planStep, int) {
+	for i := a; i < b; i++ {
+		q.parent[i] = i
+	}
+	for i := a; i < b; i++ {
+		if q.tab[q.order[i]] > a {
+			return nil, 0
+		}
+		q.deps(q.order[i], func(w uint32) {
+			if p := q.at(w); p != none && p >= a && p < i {
+				if x, y := q.find(p), q.find(i); x != y {
+					q.parent[max(x, y)] = min(x, y)
+				}
+			}
+		})
+	}
+	size := map[uint32]int{}
+	for i := a; i < b; i++ {
+		q.parent[i] = q.find(i)
+		size[q.parent[i]]++
+	}
+	type comp struct {
+		root uint32
+		n    int
+	}
+	cs := make([]comp, 0, len(size))
+	for r, n := range size {
+		cs = append(cs, comp{r, n})
+	}
+	slices.SortFunc(cs, func(x, y comp) int {
+		if x.n != y.n {
+			return y.n - x.n
+		}
+		return int(x.root) - int(y.root)
+	})
+	// 大组优先放进当前最空的线程 (用堆)
+	type bin struct{ load, id int }
+	h := make([]bin, min(q.p, len(cs)))
+	for i := range h {
+		h[i].id = i
+	}
+	where := make(map[uint32]int, len(cs))
+	most := 0
+	for _, c := range cs {
+		h[0].load += c.n
+		most = max(most, h[0].load)
+		where[c.root] = h[0].id
+		for i := 0; ; {
+			k := 2*i + 1
+			if k >= len(h) {
+				break
+			}
+			if k+1 < len(h) && h[k+1].load < h[k].load {
+				k++
+			}
+			if h[i].load <= h[k].load {
+				break
+			}
+			h[i], h[k] = h[k], h[i]
+			i = k
+		}
+	}
+	st := make(planStep, len(h))
+	for i := a; i < b; i++ { // 保持层序, 组内依赖自然满足
+		k := where[q.parent[i]]
+		st[k] = append(st[k], q.order[i])
+	}
+	return st, most + syncCost
+}
+
+func (s *solver) runPlan(steps []planStep) error {
+	var wg sync.WaitGroup
+	type task struct{ x []uint32 }
+	ch := make(chan task, 1024)
+	fail := make(chan error, 1)
+	do := func(x []uint32, t *scratch) {
+		for _, i := range x {
+			if err := s.processInstruction(s.Instructions[i], t); err != nil {
+				select {
+				case fail <- err:
+				default:
+				}
+				return
+			}
+		}
+	}
+	for range runtime.GOMAXPROCS(0) {
+		go func() {
+			var t scratch
+			for x := range ch {
+				do(x.x, &t)
+				wg.Done()
+			}
+		}()
+	}
+	defer close(ch)
+	var t scratch
+	for _, st := range steps {
+		wg.Add(len(st) - 1)
+		for _, x := range st[1:] {
+			ch <- task{x}
+		}
+		do(st[0], &t)
+		wg.Wait()
+		select {
+		case err := <-fail:
+			return err
+		default:
+		}
+	}
+	for i := range s.solved {
+		if !s.solved[i] {
+			return errors.New("solver didn't assign a value to all wires")
+		}
+	}
+	return nil
+}
