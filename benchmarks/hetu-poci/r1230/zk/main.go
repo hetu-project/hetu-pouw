@@ -123,6 +123,8 @@ func main() {
 		serveAll(os.Args[2:])
 	case "check":
 		checkAll(os.Args[2:])
+	case "trees":
+		compareTrees(os.Args[2:])
 	case "finger":
 		fingerprints()
 	case "same":

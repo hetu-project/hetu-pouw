@@ -1,0 +1,25 @@
+== tree-fp8
+fp8 gpu_s 3.144894539
+fp8 gpu_s 2.759455692
+fp8 gpu_s 2.665022322
+fp8 cpu_s 27.131702279 values 2097151 different 0 index 0 0 root 1470b0c3ecff4caac3525cacad03ab66aa8a01d74955c792cd616bb92768cb13
+== tree-mixed
+mixed gpu_s 3.11653542
+mixed gpu_s 2.734809438
+mixed gpu_s 2.624017433
+mixed cpu_s 27.197339667 values 2097151 different 0 index 65536 65536 root 2546497263b76bc1ef3ddc0124dae88f87e261b3078411f1a69b33cdc58c19c4
+== cmp.random
+random gpu_s 6.529707308
+random gpu_s 5.400253105
+random gpu_s 5.685158174
+random cpu_s 44.735885688 values 2097151 different 0 index 0 0 root 3015f3f7a8acabc1041debbc5a8cbeec3b413511fad26c7031eeea383aeae76e
+== tree-512
+random gpu_s 1.558875445
+random gpu_s 1.13194399
+random gpu_s 1.241836428
+random cpu_s 8.4888414 values 524287 different 0 index 0 0 root 030de3ed9d64c4034a7ba6a940cb83d093e477b71dbeb79fc6a0227664006b09
+random gpu_s 1.227229872
+random gpu_s 0.716581656
+random gpu_s 0.721525619
+random cpu_s 7.928659089 values 524287 different 0 index 0 0 root 2bbcf25f2f4ee1728c32b3fbca8d19998806eedf8939b8f3a9c3e7fe462d928b
+说明: 每段最后一行是 CPU 版与逐值比较的结果。random (2,048 词) 一段与另一组比较同时运行, 用时偏长, 只看一致性。tree-512 前四行每批 8 层, 后四行每批 32 层 (现默认)。

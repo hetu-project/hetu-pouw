@@ -1,0 +1,27 @@
+{
+ "mode": "cpu",
+ "threads": 64,
+ "idle_w": 121.7,
+ "s": [
+  25.623,
+  25.108,
+  25.143
+ ],
+ "joule": [
+  3113,
+  3047,
+  3046
+ ],
+ "mean_s": 25.126,
+ "mean_j": 3046,
+ "proofs_ok": {
+  "in": true,
+  "att": true,
+  "out": true
+ },
+ "wrong_root_accepted": {
+  "in": false,
+  "att": false,
+  "out": false
+ }
+}

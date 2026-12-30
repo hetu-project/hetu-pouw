@@ -391,8 +391,31 @@ func nodeHash(i int, h [NR]E) E {
 	return hsh(append([]E{el(301), saltOf(i)}, h[:]...)...)
 }
 func traceIdx(l, tok int) int { return (l+1)<<TL | tok }
+
+// 显卡版: 返回所有节点的行指纹与全部 KV 叶子; 不带显卡编译时为 nil。HETU_TREE=cpu 强制用原来的 CPU 版。
+var gpuRows func(dir string) ([][NR]E, []E)
+
 func traceTree() Tree {
 	leaves := make([]E, 1<<TD)
+	if gpuRows != nil && os.Getenv("HETU_TREE") != "cpu" {
+		var wg sync.WaitGroup
+		wg.Add(1)
+		go func() { // 与显卡同时进行: 输入输出两端的叶子, 以及按行内容找回 7 位码用的索引
+			defer wg.Done()
+			endLeaves(leaves)
+			if mode7 {
+				par(32*T, func(i int) {
+					x := readAt(dataDir+"/trace.bin", (int64(i)*int64(start[10])+int64(start[1]))*2, H*2)
+					devRow.Store(sha256.Sum256(x), [2]int{i / T, i % T})
+				})
+			}
+		}()
+		rows, kv := gpuRows(dataDir)
+		par(33*T, func(i int) { leaves[i] = nodeHash(i, rows[i]) })
+		copy(leaves[KVBase:], kv)
+		wg.Wait()
+		return grow(leaves)
+	}
 	par(33*T, func(i int) {
 		r := readRows(i/T-1, i%T)
 		leaves[i] = nodeHash(i, r.hashes())
@@ -404,6 +427,54 @@ func traceTree() Tree {
 	})
 	endLeaves(leaves)
 	return grow(leaves)
+}
+
+// 同一条记录分别用显卡和 CPU 建树, 逐个比较每一层的每个值
+func compareTrees(dirs []string) {
+	if gpuRows == nil {
+		panic("built without GPU support")
+	}
+	index := func() map[any]any {
+		m := map[any]any{}
+		devRow.Range(func(k, v any) bool { m[k] = v; return true })
+		devRow.Clear()
+		return m
+	}
+	for _, d := range dirs {
+		dataDir = d
+		var g Tree
+		for range 3 {
+			index()
+			t0 := time.Now()
+			g = traceTree()
+			fmt.Println(d, "gpu_s", time.Since(t0).Seconds())
+		}
+		gi := index()
+		must(os.Setenv("HETU_TREE", "cpu"))
+		t0 := time.Now()
+		c := traceTree()
+		sec := time.Since(t0).Seconds()
+		must(os.Unsetenv("HETU_TREE"))
+		ci := index()
+		n, bad := 0, 0
+		for k := range c {
+			for i := range c[k] {
+				n++
+				if c[k][i] != g[k][i] {
+					bad++
+				}
+			}
+		}
+		for k, v := range ci {
+			if gi[k] != v {
+				bad++
+			}
+		}
+		fmt.Println(d, "cpu_s", sec, "values", n, "different", bad, "index", len(ci), len(gi), "root", b32(g[TD][0]))
+		if bad != 0 || len(ci) != len(gi) {
+			os.Exit(1)
+		}
+	}
 }
 
 // 旋转位置表: 每个位置 cos[64] sin[64], 存 2^30 定点并加 2^30 变为非负

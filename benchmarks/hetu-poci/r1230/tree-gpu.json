@@ -1,0 +1,39 @@
+{
+ "mode": "gpu",
+ "threads": 64,
+ "idle_w": 121.2,
+ "s": [
+  3.139,
+  2.605,
+  2.605,
+  2.588,
+  2.614,
+  2.623,
+  2.674,
+  2.629,
+  2.728
+ ],
+ "joule": [
+  843,
+  788,
+  789,
+  791,
+  804,
+  791,
+  805,
+  792,
+  806
+ ],
+ "mean_s": 2.633,
+ "mean_j": 796,
+ "proofs_ok": {
+  "in": true,
+  "att": true,
+  "out": true
+ },
+ "wrong_root_accepted": {
+  "in": false,
+  "att": false,
+  "out": false
+ }
+}
