@@ -1,0 +1,42 @@
+honest 0 layer 20 token 1847 err <nil> solve_s 0.683764393
+honest 1 layer 16 token 922 err <nil> solve_s 0.571530605
+honest 2 layer 15 token 1084 err <nil> solve_s 0.528910258
+honest 3 layer 25 token 456 err <nil> solve_s 0.490658194
+honest 4 layer 31 token 1567 err <nil> solve_s 0.537285843
+honest 5 layer 23 token 364 err <nil> solve_s 0.603050326
+honest 6 layer 16 token 1353 err <nil> solve_s 0.574910532
+honest 7 layer 0 token 1008 err <nil> solve_s 0.610348841
+honest 8 layer 6 token 900 err <nil> solve_s 0.752184819
+honest 9 layer 31 token 386 err <nil> solve_s 0.68846325
+honest 10 layer 6 token 395 err <nil> solve_s 0.691079932
+honest 11 layer 15 token 1031 err <nil> solve_s 0.641366779
+honest 12 layer 29 token 946 err <nil> solve_s 0.66396204
+honest 13 layer 4 token 1460 err <nil> solve_s 0.606668521
+honest 14 layer 11 token 1715 err <nil> solve_s 0.594732654
+honest 15 layer 27 token 918 err <nil> solve_s 0.588586586
+honest 16 layer 19 token 1170 err <nil> solve_s 0.592552795
+honest 17 layer 24 token 622 err <nil> solve_s 0.596570033
+honest 18 layer 31 token 1697 err <nil> solve_s 0.556501439
+honest 19 layer 28 token 751 err <nil> solve_s 0.627025352
+honest 20 layer 27 token 316 err <nil> solve_s 0.615039507
+honest 21 layer 8 token 1349 err <nil> solve_s 0.579243333
+honest 22 layer 1 token 726 err <nil> solve_s 0.505600599
+honest 23 layer 5 token 1357 err <nil> solve_s 0.459934107
+RESULT in | 诚实对照 | 期望 accept | 通过 12/12 | 符合 true 
+RESULT in | 换掉抽中位置的词,模型输入不变 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT in | 整段词序列错位 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT in | 随机编造词向量行 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT in | 词向量改1个元素 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT in | 用别的词的词向量 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT in | 自己另出一道题,却声称是用户订单 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT in | 发给用户的回复与记录不同 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT in | 把生成的词算成输入 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT in | 用不存在的词号 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT in | 换错词号(出示另一行的路径) | 期望 reject | 通过 0/12 | 符合 true 
+RESULT in | 提交后换词(根不变) | 期望 reject | 通过 0/12 | 符合 true 
+RESULT in | 诚实:查前缀的16个位置 | 期望 accept | 通过 12/12 | 符合 true 
+RESULT in | 旧记录直接报成新名额(只改公开前缀) | 期望 reject | 通过 0/12 | 符合 true 
+RESULT in | 旧记录改词不改模型输入,查前缀位置 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT in | 前缀只换1个词 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT in | 对照:前缀的词向量也照实换(由后面各层抓) | 期望 gap | 通过 12/12 | 符合 true 
+RESULT in | 偷工:只换1个词 | 期望 rate | 通过 12/12 | 符合 true 

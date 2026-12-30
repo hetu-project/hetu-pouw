@@ -1,0 +1,44 @@
+honest 0 layer 20 token 1847 err <nil> solve_s 1.727190844
+honest 1 layer 16 token 922 err <nil> solve_s 1.748129818
+honest 2 layer 15 token 1084 err <nil> solve_s 1.761176212
+honest 3 layer 25 token 456 err <nil> solve_s 1.779276795
+honest 4 layer 31 token 1567 err <nil> solve_s 1.872913324
+honest 5 layer 23 token 364 err <nil> solve_s 1.842287245
+honest 6 layer 16 token 1353 err <nil> solve_s 1.885868667
+honest 7 layer 0 token 1008 err <nil> solve_s 1.9622494050000001
+honest 8 layer 6 token 900 err <nil> solve_s 1.884497753
+honest 9 layer 31 token 386 err <nil> solve_s 1.869402456
+honest 10 layer 6 token 395 err <nil> solve_s 1.9540439539999999
+honest 11 layer 15 token 1031 err <nil> solve_s 1.831885165
+honest 12 layer 29 token 946 err <nil> solve_s 2.007376937
+honest 13 layer 4 token 1460 err <nil> solve_s 2.137147097
+honest 14 layer 11 token 1715 err <nil> solve_s 1.910307101
+honest 15 layer 27 token 918 err <nil> solve_s 1.917300675
+honest 16 layer 19 token 1170 err <nil> solve_s 1.753393676
+honest 17 layer 24 token 622 err <nil> solve_s 1.8845089339999999
+honest 18 layer 31 token 1697 err <nil> solve_s 1.872481724
+honest 19 layer 28 token 751 err <nil> solve_s 2.115132647
+honest 20 layer 27 token 316 err <nil> solve_s 1.947284298
+honest 21 layer 8 token 1349 err <nil> solve_s 1.83233529
+honest 22 layer 1 token 726 err <nil> solve_s 1.898780763
+honest 23 layer 5 token 1357 err <nil> solve_s 2.216564322
+RESULT atn | 诚实对照 | 期望 accept | 通过 12/12 | 符合 true 
+RESULT atn | 对照:CPU按公式重算y | 期望 accept | 通过 12/12 | 符合 true 
+RESULT atn | 编造注意力输出y,其余照算(原缺口) | 期望 reject | 通过 0/12 | 符合 true 
+RESULT atn | y真实值错位 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT atn | 复用上一token的y | 期望 reject | 通过 0/12 | 符合 true 
+RESULT atn | 不算权重,直接平均 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT atn | y改1个元素(峰值的5%) | 期望 reject | 通过 0/12 | 符合 true 
+RESULT atn | 换掉q'(与y不符) | 期望 reject | 通过 0/12 | 符合 true 
+RESULT atn | 编造历史K/V,y不变 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT atn | 抬高Smax使权重归零 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT atn | 遮罩:漏掉1个历史 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT atn | 遮罩:用未来token顶替 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT atn | 改1个指数 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT atn | 提交后换历史(根不变) | 期望 reject | 通过 0/12 | 符合 true 
+RESULT atn | 历史与y一起编造且自洽,但根用诚实的 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT atn | 拿别的KV组来证 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT atn | 近似:只算后一半历史 | 期望 rate | 通过 0/12 | 符合 true 
+RESULT atn | 近似:只算最近128 | 期望 rate | 通过 0/12 | 符合 true 
+RESULT atn | 偷工:32个头里编造10% | 期望 rate | 通过 10/12 | 符合 true 
+RESULT atn | 对照:历史与y一起编造(应由B段抓) | 期望 gap | 通过 12/12 | 符合 true 

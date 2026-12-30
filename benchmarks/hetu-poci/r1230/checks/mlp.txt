@@ -1,0 +1,38 @@
+honest 0 layer 20 token 1847 err <nil> solve_s 1.182551543
+honest 1 layer 16 token 922 err <nil> solve_s 1.094610817
+honest 2 layer 15 token 1084 err <nil> solve_s 1.050579967
+honest 3 layer 25 token 456 err <nil> solve_s 1.08754884
+honest 4 layer 31 token 1567 err <nil> solve_s 1.695908583
+honest 5 layer 23 token 364 err <nil> solve_s 1.041071722
+honest 6 layer 16 token 1353 err <nil> solve_s 1.071554739
+honest 7 layer 0 token 1008 err <nil> solve_s 1.596301695
+honest 8 layer 6 token 900 err <nil> solve_s 1.104926353
+honest 9 layer 31 token 386 err <nil> solve_s 1.063023689
+honest 10 layer 6 token 395 err <nil> solve_s 1.669169399
+honest 11 layer 15 token 1031 err <nil> solve_s 1.192285592
+honest 12 layer 29 token 946 err <nil> solve_s 1.7335350489999999
+honest 13 layer 4 token 1460 err <nil> solve_s 1.695277301
+honest 14 layer 11 token 1715 err <nil> solve_s 1.818299023
+honest 15 layer 27 token 918 err <nil> solve_s 1.8107272079999999
+honest 16 layer 19 token 1170 err <nil> solve_s 1.278328129
+honest 17 layer 24 token 622 err <nil> solve_s 1.172340916
+honest 18 layer 31 token 1697 err <nil> solve_s 1.82726676
+honest 19 layer 28 token 751 err <nil> solve_s 1.921466459
+honest 20 layer 27 token 316 err <nil> solve_s 1.946188486
+honest 21 layer 8 token 1349 err <nil> solve_s 1.9155549619999999
+honest 22 layer 1 token 726 err <nil> solve_s 1.92707036
+honest 23 layer 5 token 1357 err <nil> solve_s 1.964422376
+RESULT mlp | 诚实对照 | 期望 accept | 通过 12/12 | 符合 true 
+RESULT mlp | 整段随机编造(不跑模型) | 期望 reject | 通过 0/12 | 符合 true 
+RESULT mlp | 旧攻击:编造后只算对各1个通道 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT mlp | 跳过Gate/Up(真实值错位) | 期望 reject | 通过 0/12 | 符合 true 
+RESULT mlp | 跳过Down(真实值错位) | 期望 reject | 通过 0/12 | 符合 true 
+RESULT mlp | 复用相邻token的MLP结果 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT mlp | 残差输出改1个元素 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT mlp | 对照:篡改mid但MLP全部照算(应由B段抓) | 期望 gap | 通过 12/12 | 符合 true 
+RESULT mlp | 激活行改1个码 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT mlp | 放大激活尺度2% | 期望 reject | 通过 0/12 | 符合 true 
+RESULT mlp | 提交后换数据(根不变) | 期望 reject | 通过 0/12 | 符合 true 
+RESULT mlp | 换用别的权重行 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT mlp | 偷工10%的Gate/Up通道 | 期望 rate | 通过 7/12 | 符合 true 
+RESULT mlp | 偷工30%的Gate/Up通道 | 期望 rate | 通过 5/12 | 符合 true 

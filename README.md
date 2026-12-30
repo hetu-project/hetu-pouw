@@ -10,7 +10,7 @@ A research proposal for rewarding useful AI inference. This branch includes a pu
 
 把奖励发给真实跑完的推理：先登记并质押，再用事后随机数抽查，用零知识证明验证，作假罚没。单机全流程已跑通，还没有上链。
 
-[白皮书 v3.0 草案](docs/hetu-poci/v3/whitepaper.md) · [v3 技术方案](docs/hetu-poci/v3/technical-design.md) · [v3 测试方案](docs/hetu-poci/v3/test-plan.md) · [12-29 测试记录](benchmarks/hetu-poci/r1229/README.md) · [白皮书 v2.0](docs/hetu-poci/whitepaper-core.md) · [与 hetu-chain 的四套合并方案和抗量子](docs/hetu-poci/merge-options.md) · [详细设计](docs/hetu-poci/design.md) · [H100 实测数据](benchmarks/hetu-poci/README.md)
+[白皮书 v3.0 草案](docs/hetu-poci/v3/whitepaper.md) · [v3 技术方案](docs/hetu-poci/v3/technical-design.md) · [v3 测试方案](docs/hetu-poci/v3/test-plan.md) · [12-29 测试记录](benchmarks/hetu-poci/r1229/README.md) · [12-30 抽查成本](benchmarks/hetu-poci/r1230/README.md) · [白皮书 v2.0](docs/hetu-poci/whitepaper-core.md) · [与 hetu-chain 的四套合并方案和抗量子](docs/hetu-poci/merge-options.md) · [详细设计](docs/hetu-poci/design.md) · [H100 实测数据](benchmarks/hetu-poci/README.md)
 
 以下各节是此前 Aurelia 协议的实验，口径不同，不能与 PoCI 的数字直接相加。
 

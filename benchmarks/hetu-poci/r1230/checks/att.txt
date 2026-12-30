@@ -1,0 +1,38 @@
+honest 0 layer 20 token 1847 err <nil> solve_s 2.035267106
+honest 1 layer 16 token 922 err <nil> solve_s 1.84221846
+honest 2 layer 15 token 1084 err <nil> solve_s 1.867218437
+honest 3 layer 25 token 456 err <nil> solve_s 1.195544234
+honest 4 layer 31 token 1567 err <nil> solve_s 1.065032629
+honest 5 layer 23 token 364 err <nil> solve_s 0.974572318
+honest 6 layer 16 token 1353 err <nil> solve_s 1.012992689
+honest 7 layer 0 token 1008 err <nil> solve_s 1.062968283
+honest 8 layer 6 token 900 err <nil> solve_s 1.01197046
+honest 9 layer 31 token 386 err <nil> solve_s 1.241672017
+honest 10 layer 6 token 395 err <nil> solve_s 1.018544594
+honest 11 layer 15 token 1031 err <nil> solve_s 0.917689788
+honest 12 layer 29 token 946 err <nil> solve_s 0.90583883
+honest 13 layer 4 token 1460 err <nil> solve_s 0.936440424
+honest 14 layer 11 token 1715 err <nil> solve_s 0.929837916
+honest 15 layer 27 token 918 err <nil> solve_s 0.997994725
+honest 16 layer 19 token 1170 err <nil> solve_s 1.278653103
+honest 17 layer 24 token 622 err <nil> solve_s 0.94069285
+honest 18 layer 31 token 1697 err <nil> solve_s 1.258581471
+honest 19 layer 28 token 751 err <nil> solve_s 1.056666481
+honest 20 layer 27 token 316 err <nil> solve_s 1.062487999
+honest 21 layer 8 token 1349 err <nil> solve_s 0.988671669
+honest 22 layer 1 token 726 err <nil> solve_s 1.188461647
+honest 23 layer 5 token 1357 err <nil> solve_s 1.388237589
+RESULT att | 诚实对照 | 期望 accept | 通过 12/12 | 符合 true 
+RESULT att | 整段随机编造(不跑模型) | 期望 reject | 通过 0/12 | 符合 true 
+RESULT att | 跳过Q/K/V(真实值错位) | 期望 reject | 通过 0/12 | 符合 true 
+RESULT att | 跳过O(真实值错位) | 期望 reject | 通过 0/12 | 符合 true 
+RESULT att | 上一层输出换成别的token(重新提交) | 期望 reject | 通过 0/12 | 符合 true 
+RESULT att | 提交后换数据(根不变) | 期望 reject | 通过 0/12 | 符合 true 
+RESULT att | 换用别的权重行 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT att | 残差输出改1个元素 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT att | k'未按位置旋转(直接用k) | 期望 reject | 通过 0/12 | 符合 true 
+RESULT att | q'编造 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT att | k'/v整行编造(应付注意力电路) | 期望 reject | 通过 0/12 | 符合 true 
+RESULT att | KV叶子与本行不一致 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT att | 用别的位置的旋转表 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT att | 对照:编造注意力输出y,其余照算(由C段抓) | 期望 gap | 通过 12/12 | 符合 true 

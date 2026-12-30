@@ -1,0 +1,41 @@
+honest 0 layer 20 token 1847 err <nil> solve_s 7.659796133
+honest 1 layer 16 token 922 err <nil> solve_s 6.4853996259999995
+honest 2 layer 15 token 1084 err <nil> solve_s 8.20362246
+honest 3 layer 25 token 456 err <nil> solve_s 9.691455273
+honest 4 layer 31 token 1567 err <nil> solve_s 9.73909971
+honest 5 layer 23 token 364 err <nil> solve_s 9.488430451
+honest 6 layer 16 token 1353 err <nil> solve_s 10.112567796
+honest 7 layer 0 token 1008 err <nil> solve_s 9.756051526
+honest 8 layer 6 token 900 err <nil> solve_s 11.064211164
+honest 9 layer 31 token 386 err <nil> solve_s 10.049354785
+honest 10 layer 6 token 395 err <nil> solve_s 10.096402765
+honest 11 layer 15 token 1031 err <nil> solve_s 10.0330661
+honest 12 layer 29 token 946 err <nil> solve_s 11.149958068
+honest 13 layer 4 token 1460 err <nil> solve_s 10.716750931
+honest 14 layer 11 token 1715 err <nil> solve_s 10.087619717
+honest 15 layer 27 token 918 err <nil> solve_s 9.924225006
+honest 16 layer 19 token 1170 err <nil> solve_s 10.16154998
+honest 17 layer 24 token 622 err <nil> solve_s 9.966974619
+honest 18 layer 31 token 1697 err <nil> solve_s 10.450412787
+honest 19 layer 28 token 751 err <nil> solve_s 10.44380421
+honest 20 layer 27 token 316 err <nil> solve_s 10.189082062
+honest 21 layer 8 token 1349 err <nil> solve_s 9.664708823
+honest 22 layer 1 token 726 err <nil> solve_s 11.593473667
+honest 23 layer 5 token 1357 err <nil> solve_s 10.341294496
+RESULT dn | 诚实对照 | 期望 accept | 通过 12/12 | 符合 true 
+RESULT dn | 诚实:不挖矿时精确计算的结果 | 期望 accept | 通过 12/12 | 符合 true 
+RESULT dn | 整段随机编造(不跑模型) | 期望 reject | 通过 0/12 | 符合 true 
+RESULT dn | 跳过矩阵乘(真实值错位) | 期望 reject | 通过 0/12 | 符合 true 
+RESULT dn | 整行填零 | 期望 rate | 通过 0/12 | 符合 true 
+RESULT dn | 复用相邻token的结果 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT dn | 夸大峰值以放宽门槛 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT dn | 峰值及其来源一起夸大 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT dn | 夸大范数以放宽门槛 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT dn | 夸大平方和以放宽门槛 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT dn | 篡改权重行登记的系数 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT dn | 换用别的权重行 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT dn | 提交后换数据(根不变) | 期望 reject | 通过 0/12 | 符合 true 
+RESULT dn | 偷工30%的通道 | 期望 rate | 通过 0/12 | 符合 true 
+RESULT dn | 偷工10%的通道 | 期望 rate | 通过 1/12 | 符合 true 
+RESULT dn | 只算最大的一半输入 | 期望 rate | 通过 10/12 | 符合 true 
+RESULT dn | 残差输出改1个元素 | 期望 reject | 通过 0/12 | 符合 true 

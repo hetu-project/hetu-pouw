@@ -1,0 +1,42 @@
+honest 0 layer 20 token 1847 err <nil> solve_s 2.75044951
+honest 1 layer 16 token 922 err <nil> solve_s 2.268303915
+honest 2 layer 15 token 1084 err <nil> solve_s 2.243444976
+honest 3 layer 25 token 456 err <nil> solve_s 3.288596649
+honest 4 layer 31 token 1567 err <nil> solve_s 2.348568484
+honest 5 layer 23 token 364 err <nil> solve_s 2.18344348
+honest 6 layer 16 token 1353 err <nil> solve_s 2.090314394
+honest 7 layer 0 token 1008 err <nil> solve_s 2.07097906
+honest 8 layer 6 token 900 err <nil> solve_s 2.1736743
+honest 9 layer 31 token 386 err <nil> solve_s 2.648822211
+honest 10 layer 6 token 395 err <nil> solve_s 2.478979472
+honest 11 layer 15 token 1031 err <nil> solve_s 2.235337199
+honest 12 layer 29 token 946 err <nil> solve_s 1.984161208
+honest 13 layer 4 token 1460 err <nil> solve_s 2.147928554
+honest 14 layer 11 token 1715 err <nil> solve_s 1.978905599
+honest 15 layer 27 token 918 err <nil> solve_s 2.437476919
+honest 16 layer 19 token 1170 err <nil> solve_s 2.543758005
+honest 17 layer 24 token 622 err <nil> solve_s 2.180628857
+honest 18 layer 31 token 1697 err <nil> solve_s 2.801321717
+honest 19 layer 28 token 751 err <nil> solve_s 2.030032405
+honest 20 layer 27 token 316 err <nil> solve_s 2.842992647
+honest 21 layer 8 token 1349 err <nil> solve_s 3.093243404
+honest 22 layer 1 token 726 err <nil> solve_s 2.397551004
+honest 23 layer 5 token 1357 err <nil> solve_s 2.762260832
+RESULT out | 诚实对照 | 期望 accept | 通过 12/12 | 符合 true 
+RESULT out | 输出第二名的词 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT out | 输出随机词 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT out | 输出随机词,并抬高它的打分 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT out | 不算输出层,打分全部编造 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT out | 打分编造,只算对输出词 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT out | 最后一层的行换成上一个词的 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT out | 最后一层的行随机编造 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT out | 真正最高分写成无效数值 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT out | 放大归一化系数1% | 期望 reject | 通过 0/12 | 符合 true 
+RESULT out | 换用别的归一化行 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT out | 换用别的输出头行 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT out | 把输入长度报小 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT out | 提交后换打分(根不变) | 期望 reject | 通过 0/12 | 符合 true 
+RESULT out | 偷工:编造30%的打分 | 期望 rate | 通过 0/12 | 符合 true 
+RESULT out | 已知弱点:输出第2名,只压低第1名的打分 | 期望 gap | 通过 12/12 | 符合 true 
+RESULT out | 同上,但有人点名质询真正的第1名 | 期望 reject | 通过 0/12 | 符合 true 
+RESULT out | 输出第1万名,压低前面全部打分 | 期望 rate | 通过 7/12 | 符合 true 
