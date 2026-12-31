@@ -58,4 +58,18 @@ b=[c for f in('5.gu','31.gu','15.dn') for c in J(q+'bind.%s.json'%f)['cases']];p
 ck('FP8 绑定诚实',ps(lambda c:c['case']=='诚实'),[60,60]);ck('FP8 绑定伪造',ps(lambda c:c['case']!='诚实'),[0,246])
 r=[c for f in('5.gu','15.dn') for c in J(q+'rule.%s.json'%f)['cases']];ck('FP8 出块规则',(sum(c['got']==c['expect'] for c in r),len(r)),(44,44))
 z=[x for f in('gu','dn') for x in J(q+'zk2.forge.%s.json'%f)['zk'] if x['circuit']=='att'];ck('记录和矩阵一起造假, 注意力证明失败',(sum(not x['ok'] for x in z),len(z)),(10,10))
+# Alpha 兑换模拟 (假设数字)
+a=J('alpha/results.json');u={(x['rule'],x['sell'],x['revenue']):x for x in a['runs']}
+ck('Alpha 价格/开始 (增发全卖, 一半加池全卖, 增发卖半, 一半加池卖半)',[round(u[k]['price_vs_start'],3) for k in(('A',1.0,0.0),('C',1.0,0.0),('A',.5,0.0),('C',.5,0.0))],[.067,1.026,.1,11.805])
+ck('Alpha 集中抛售拿回 % (增发, 一半加池, 只买不加池)',[round(u[(r,.5,0.0)]['run_recovers_pct_of_paper'],1) for r in 'ACB'],[74.8,58.5,3.8])
+ck('Alpha 抢先买卖盈亏 (每天 1 次, 每块)',[round(a['frontrun'][k]) for k in('1','7200')],[257,-5])
+t=J('alpha/attack.json');z={k.split()[0]:v for k,v in t['rules'].items()}
+ck('Alpha 能赚钱的攻击占比 %',[round(z[k]['leak_pct'],1) for k in('S1','S2','S3','S4','S6','R1','R2','R3')],[71.9,46.9,26.8,11.8,11.5,0.0,0.0,2.0])
+ck('Alpha 补贴被多拿 %',[max(0,round(100*z[k]['max_excess']/z[k]['detail']['paid'])) for k in('S1','S2','S3','S4','S6','R1','R2','R3')],[100,74,99,99,50,0,0,21])
+y=J('alpha/check.json');ck('配套低于平台比例时都不赚钱, 高于时都赚钱',(all(x['best_excess']<=0 for x in y if x['match']<x['platform']),all(x['best_excess']>0 for x in y if x['match']>x['platform'])),(True,True))
+ck('后来的买家亏 %',round(t['late_buyer']['R1 direct, fee burn']['late'],1),-18.4)
+w=J('alpha/round3.json');h=w['idle_holder'];ck('配套被不干活的持有人拿走 (进池, 给矿工)',[round(h[k]['profit']-h['none']['profit']) for k in('pool','miner')],[18240,0])
+ck('假客户只在配套高于协议留存时赚钱',all((x['best_profit']>0)==(x['match']>.15-x['owner_cut']+1e-9) for x in w['fake_customers']),True)
+ck('系数/固定比例 定错 5% 后的占比',[round(w['price_factor'][k+', error 5%'],1) for k in('factor','budget')],[99.9,51.2])
+ck('最终规则 24,000 组攻击最好盈亏',(w['final']['tried'],w['final']['best_profit']<0),(24000,True))
 print(f'{n-bad}/{n} 项一致');raise SystemExit(bad>0)

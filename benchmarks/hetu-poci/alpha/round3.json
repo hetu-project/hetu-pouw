@@ -1,0 +1,244 @@
+{
+ "fake_customers": [
+  {
+   "match_to": "pool",
+   "owner_cut": 0.0,
+   "match": 0.05,
+   "best_profit": -100.17843825296703
+  },
+  {
+   "match_to": "pool",
+   "owner_cut": 0.0,
+   "match": 0.1,
+   "best_profit": -100.17843825296703
+  },
+  {
+   "match_to": "pool",
+   "owner_cut": 0.0,
+   "match": 0.15,
+   "best_profit": -100.17843825296703
+  },
+  {
+   "match_to": "pool",
+   "owner_cut": 0.0,
+   "match": 0.2,
+   "best_profit": 96510.62573658582
+  },
+  {
+   "match_to": "pool",
+   "owner_cut": 0.05,
+   "match": 0.05,
+   "best_profit": -100.17843825296703
+  },
+  {
+   "match_to": "pool",
+   "owner_cut": 0.05,
+   "match": 0.1,
+   "best_profit": -100.17843825296703
+  },
+  {
+   "match_to": "pool",
+   "owner_cut": 0.05,
+   "match": 0.15,
+   "best_profit": 96511.72200464469
+  },
+  {
+   "match_to": "pool",
+   "owner_cut": 0.05,
+   "match": 0.2,
+   "best_profit": 194729.90923988546
+  },
+  {
+   "match_to": "pool",
+   "owner_cut": 0.1,
+   "match": 0.05,
+   "best_profit": -100.17843825296703
+  },
+  {
+   "match_to": "pool",
+   "owner_cut": 0.1,
+   "match": 0.1,
+   "best_profit": 96513.35943993361
+  },
+  {
+   "match_to": "pool",
+   "owner_cut": 0.1,
+   "match": 0.15,
+   "best_profit": 194731.00550794892
+  },
+  {
+   "match_to": "pool",
+   "owner_cut": 0.1,
+   "match": 0.2,
+   "best_profit": 292949.1927431897
+  },
+  {
+   "match_to": "miner",
+   "owner_cut": 0.0,
+   "match": 0.05,
+   "best_profit": -100.17843825296703
+  },
+  {
+   "match_to": "miner",
+   "owner_cut": 0.0,
+   "match": 0.1,
+   "best_profit": -100.17843825296703
+  },
+  {
+   "match_to": "miner",
+   "owner_cut": 0.0,
+   "match": 0.15,
+   "best_profit": -100.17843825296703
+  },
+  {
+   "match_to": "miner",
+   "owner_cut": 0.0,
+   "match": 0.2,
+   "best_profit": 96521.42965849885
+  },
+  {
+   "match_to": "miner",
+   "owner_cut": 0.05,
+   "match": 0.05,
+   "best_profit": -100.17843825296703
+  },
+  {
+   "match_to": "miner",
+   "owner_cut": 0.05,
+   "match": 0.1,
+   "best_profit": -100.17843825296703
+  },
+  {
+   "match_to": "miner",
+   "owner_cut": 0.05,
+   "match": 0.15,
+   "best_profit": 96521.42965850033
+  },
+  {
+   "match_to": "miner",
+   "owner_cut": 0.05,
+   "match": 0.2,
+   "best_profit": 194740.71316180055
+  },
+  {
+   "match_to": "miner",
+   "owner_cut": 0.1,
+   "match": 0.05,
+   "best_profit": -100.17843825296703
+  },
+  {
+   "match_to": "miner",
+   "owner_cut": 0.1,
+   "match": 0.1,
+   "best_profit": 96521.4296584982
+  },
+  {
+   "match_to": "miner",
+   "owner_cut": 0.1,
+   "match": 0.15,
+   "best_profit": 194740.71316180035
+  },
+  {
+   "match_to": "miner",
+   "owner_cut": 0.1,
+   "match": 0.2,
+   "best_profit": 292959.99666510057
+  }
+ ],
+ "refund": {
+  "pool, window=False": 25154.993396927668,
+  "pool, window=True": -100.17843825296703,
+  "miner, window=False": 25162.054214260042,
+  "miner, window=True": -100.17843825296703
+ },
+ "idle_holder": {
+  "none": {
+   "profit": 17219.47581108607,
+   "subsidy": 0.0,
+   "from_fees": 18250.0
+  },
+  "pool": {
+   "profit": 35459.64945350814,
+   "subsidy": 18250.0,
+   "from_fees": 18250.0
+  },
+  "miner": {
+   "profit": 17219.47581108607,
+   "subsidy": 18250.0,
+   "from_fees": 18250.0
+  }
+ },
+ "crowd_out": {
+  "0.05": {
+   "fake_fee_per_day": 28800.0,
+   "loss_per_day": 2879.9999999999995,
+   "denied_per_day": 1440
+  },
+  "0.1": {
+   "fake_fee_per_day": 14400.0,
+   "loss_per_day": 719.9999999999999,
+   "denied_per_day": 1440
+  }
+ },
+ "recheck": {
+  "check 5%, collude 0%, checkers 1": 18.999999999999996,
+  "check 5%, collude 0%, checkers 3": 18.999999999999996,
+  "check 5%, collude 30%, checkers 1": 27.571428571428573,
+  "check 5%, collude 30%, checkers 3": 19.554984583761563,
+  "check 5%, collude 50%, checkers 1": 39.0,
+  "check 5%, collude 50%, checkers 3": 21.857142857142858,
+  "check 5%, collude 70%, checkers 1": 65.66666666666666,
+  "check 5%, collude 70%, checkers 3": 29.441400304414,
+  "check 20%, collude 0%, checkers 1": 4.0,
+  "check 20%, collude 0%, checkers 3": 4.0,
+  "check 20%, collude 30%, checkers 1": 6.142857142857143,
+  "check 20%, collude 30%, checkers 3": 4.138746145940391,
+  "check 20%, collude 50%, checkers 1": 9.0,
+  "check 20%, collude 50%, checkers 3": 4.7142857142857135,
+  "check 20%, collude 70%, checkers 1": 15.666666666666663,
+  "check 20%, collude 70%, checkers 3": 6.6103500761035
+ },
+ "price_factor": {
+  "factor, error 5%": 99.90000238092404,
+  "factor, error 20%": 99.90000833298612,
+  "factor, error 50%": 99.90001666527779,
+  "budget, error 5%": 51.21951219512195,
+  "budget, error 20%": 54.54545454545454,
+  "budget, error 50%": 60.0
+ },
+ "crash": {
+  "alpha_fiat_value_pct": 10.499099649924082,
+  "stake_cover_fixed": 0.4,
+  "stake_cover_revalued": 2.0
+ },
+ "launch": {
+  "lock 1000, batch=False": {
+   "sniper": 9642.617780078723,
+   "users": -9652.490400381885
+  },
+  "lock 1000, batch=True": {
+   "sniper": 6649.289930649678,
+   "users": -6656.397964352464
+  },
+  "lock 10000, batch=False": {
+   "sniper": 3868.71918436734,
+   "users": -3911.313103748298
+  },
+  "lock 10000, batch=True": {
+   "sniper": 1648.3425366895522,
+   "users": -1683.396628969902
+  },
+  "lock 1000, batch + slow exit": {
+   "sniper": -105.92836384677071,
+   "users": 95.53322377042605
+  },
+  "lock 10000, batch + slow exit": {
+   "sniper": -21.07276351096334,
+   "users": -18.91831538616134
+  }
+ },
+ "final": {
+  "tried": 24000,
+  "best_profit": -100.33783096387347
+ }
+}
